@@ -52,6 +52,14 @@ The manifest binds schema/codec versions, transform chain, original/payload/cont
 
 It is currently a metadata validator, not an archive decoder or cross-repository runtime adapter.
 
+
+
+## New cross-domain experiment: toy-curve cascade as archive transform
+
+The toy-group transport coefficients from `dlp_solver` were reused in `synegy_ai_compress` as an optional modular symbol transform. All 65,536 16-bit symbols round-trip exactly, but the five-corpus direct-zlib ablation showed cascade+zlib payloads 5.95%–453.96% larger than direct zlib. The transform remains opt-in/research-only and is excluded from the default encoder. This is a reversible representation experiment, not a DLP solution.
+
+Evidence: `synegy_ai_compress/benchmarks/results/curve_cascade_microbench_2026-12-02.json`, CI run `46733576556`.
+
 ## Required end-to-end integration gate
 
 Before any repository is described as integrated:
