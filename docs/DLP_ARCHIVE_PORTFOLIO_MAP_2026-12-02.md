@@ -24,9 +24,9 @@ This portfolio separates mathematical cryptography research, general lossless co
 
 | Repository | Owns | Evidence / current state in this audit |
 |---|---|---|
-| [dlp_solver](https://github.com/Shtenco/dlp_solver) | DLP/ECC experiments, CRT, toy-group transport, mathematical claim boundaries | PR #22; 6/6 audit tests pass on latest branch head |
-| [synegy_ai_compress](https://github.com/Shtenco/synegy_ai_compress) | General lossless archive codecs, routing, container contract, bounded decoder research | PR #16; executable manifest validator, JSON Schema, reference lossless container, deterministic benchmarks; 29/29 tests pass and both benchmark scripts pass on latest branch head |
-| [synergy_qr_compress](https://github.com/Shtenco/synergy_qr_compress) | QTC/QTD temporal/shared-model lossless coding and QR framing | PR #2; CI passed on Python 3.10–3.13, 21 tests per version plus benchmark.py |
+| [dlp_solver](https://github.com/Shtenco/dlp_solver) | DLP/ECC experiments, CRT, toy-group transport, mathematical claim boundaries | PR #22; head `93438308`; run `46733802927`; 6/6 audit tests pass |
+| [synegy_ai_compress](https://github.com/Shtenco/synegy_ai_compress) | General lossless archive codecs, routing, container contract, bounded decoder research | PR #16; head `de77403e`; run `46734052264`; manifest validator, JSON Schema, reference container; 29/29 tests and both benchmark scripts pass |
+| [synergy_qr_compress](https://github.com/Shtenco/synergy_qr_compress) | QTC/QTD temporal/shared-model lossless coding and QR framing | PR #2; head `12e7239d`; run `46731478911`; CI passed on Python 3.10–3.13, 21 tests per version plus benchmark.py |
 | [synergy_gguf_compress](https://github.com/Shtenco/synergy_gguf_compress) | Model-specific GGUF size/quality/runtime optimization | PR #8; documentation clarifies model compression versus bit-exact archiving; main remains specification/stub |
 | [synergy_shttps](https://github.com/Shtenco/synergy_shttps) | Secure transport and authenticated framing | PR #3; compressed-payload boundary documented; main remains experimental/stub |
 
