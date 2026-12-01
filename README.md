@@ -1442,3 +1442,8 @@ flowchart LR
 ```
 
 Важно: связи в атласе разделяют **архитектурную принадлежность** и **доказанную runtime/code dependency**. Само наличие стрелки в системной карте не означает, что один репозиторий импортирует или запускает другой.
+
+
+## DLP and archive research portfolio
+
+[Portfolio map — DLP, lossless archive, temporal QR, GGUF, and secure transport](docs/DLP_ARCHIVE_PORTFOLIO_MAP_2026-12-02.md) records repository ownership, current PR/CI evidence, mathematical boundaries, and the end-to-end integration gate.
