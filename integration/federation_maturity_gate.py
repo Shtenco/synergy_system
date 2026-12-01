@@ -15,7 +15,7 @@ def main()->int:
     if not owner_repos or len(owner_repos)!=owner_inventory.get("repository_count"):
         print("OWNER INVENTORY GATE: FAIL",len(owner_repos),owner_inventory.get("repository_count"))
         return 1
-    if len({r.get("full_name") for r in owner_repos})!=91:
+    if len({r.get("full_name") for r in owner_repos})!=len(owner_repos):
         print("OWNER INVENTORY GATE: duplicate/missing full_name")
         return 1
 
