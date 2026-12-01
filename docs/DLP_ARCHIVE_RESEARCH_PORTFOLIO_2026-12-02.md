@@ -73,6 +73,21 @@ Report payload-only and full-container size. Include dictionaries, models, index
 - `synergy_qr_compress` PR #2 head `12e7239d9deeb4385e6519403e7b4bf3873a14d3`: CI passed on Python 3.10, 3.11, 3.12, 3.13; pytest and benchmark steps succeeded.
 - `synergy_gguf_compress` and `synergy_shttps`: documentation PRs have no workflow run on their current heads; do not label them CI-verified.
 
+## Curve-cascade result (2026-12-02)
+
+The verified toy-curve isomorphism coefficients were implemented as a three-stage reversible 16-bit symbol transform in `synegy_ai_compress`. The chain is (r\mapsto 12087r\mapsto49339r\mapsto34039r\pmod{99667}), equivalent to one multiplier (56767\pmod{99667}). The 16-bit source alphabet is represented in 17 bits, so the fixed-width transform expands before entropy coding.
+
+The deterministic CI microbenchmark tested random, zero, repeated, JSON-like, and code-like corpora. Cascade+zlib was 6.26%, 5.95%, 145.56%, 412.26%, and 453.96% larger than direct zlib respectively. The archive router retained raw/zlib/bzip2/XZ and did not select the cascade on those fixtures. CI run `46733583501` passed 27 tests and emitted all five benchmark rows. See [the experiment report](https://github.com/Shtenco/synegy_ai_compress/blob/integration/archive-interoperability-20261202/docs/CURVE_CASCADE_COMPRESSION_EXPERIMENT_2026-12-02.md).
+
+This is an exact toy-coordinate transform, not a compression breakthrough, not a bridge from arbitrary secp256k1 points to small curves, and not unknown-scalar recovery.
+
+## Latest verified CI snapshot
+
+- `dlp_solver` PR #22 head `c86864ff7a6df4fc8730abf13d51b2c3602d9767`: scalar audit workflow `46733758714` passed.
+- `synegy_ai_compress` PR #16 head `213712f18f975e487c008463472e25a7871f12c3`: archive contract and cascade benchmark workflow `46733728316` passed.
+- `synergy_qr_compress` PR #2 previously passed Python 3.10–3.13 tests and benchmark steps on its documented head; this does not verify an archive adapter.
+- `synergy_gguf_compress` and `synergy_shttps` remain documentation-only PRs without current runtime CI evidence.
+
 ## Next engineering gates
 
 1. Stabilize manifest schema and bind it to a real archive container.
