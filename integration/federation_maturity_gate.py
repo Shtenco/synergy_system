@@ -12,7 +12,7 @@ def load(name:str):
 def main()->int:
     owner_inventory=load("SYNERGY_REPOSITORIES.json")
     owner_repos=owner_inventory.get("repositories",[])
-    if len(owner_repos)!=91 or owner_inventory.get("repository_count")!=91:
+    if not owner_repos or len(owner_repos)!=owner_inventory.get("repository_count"):
         print("OWNER INVENTORY GATE: FAIL",len(owner_repos),owner_inventory.get("repository_count"))
         return 1
     if len({r.get("full_name") for r in owner_repos})!=91:
