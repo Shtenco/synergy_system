@@ -70,6 +70,7 @@ Before any repository is described as integrated:
 
 - The general archive repository's `source_snapshot` gitlink has no URL in `.gitmodules`; CI test jobs pass, but checkout cleanup emits a warning. Its provenance must be recovered before submodule initialization can be claimed reproducible.
 - The general archive validator is metadata-only; no common decoder API is yet available.
+- The current `synergy_system` federation maturity gate still fails after removing stale hard-coded inventory counts: two repositories remain `ARCHITECTURAL_ONLY`, backlog names/counters do not match the interface registry, and security-blocker entries do not match `SECURITY_BLOCKED` interface statuses. These are pre-existing federation-registry consistency issues outside the DLP/archive codec implementation.
 - QR temporal coding needs a stable external manifest adapter and full model-cost accounting at integration boundary.
 - GGUF repository requires an executable core and quality/runtime evidence before it can be considered a candidate component.
 - DLP research still has no proven large-to-small residue lift. No private-key recovery capability is established.
