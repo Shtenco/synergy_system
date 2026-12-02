@@ -215,3 +215,19 @@ Source review found that `SwarmScheduler::lease_until()` invoked `expire_leases(
 PR #32 now stages admission without mutation: it checks the task and current floor, rejects an already-active task, selects a worker while treating only leases expired at the proposed epoch as reclaimable, and obtains the next generation before committing lease pruning, insertion, epoch floor and generation. Failed admission does not mutate scheduler state. Regression test `rejected_future_epoch_request_does_not_poison_scheduler_clock` submits an impossible task at epoch 1,000,000 and then verifies a valid task at epoch 7 is still admitted with generation 1.
 
 The fix does not create a trusted clock. `task/lease` and `leases/expire` still accept caller-supplied epochs; those methods must be restricted to a trusted local control plane and ultimately replaced/bound to a consensus-backed monotonic epoch authority. Stdio remains explicitly non-network-facing and must not be exposed to untrusted clients. Latest Agent Fabric branch head: `5038660748c34bb437bde952e063500a22131a11`. No Actions run is available for this head; Rust build/test/Clippy remain unverified.
+
+
+## 12. Executable CI evidence and follow-up — 2026-12-02
+
+### Meta-OS PR #31
+Workflow #46913600223 executed on Python 3.12. `python -m compileall -q runtime tests` passed. Pytest reported 30 passed and 1 failed. The failed test was incorrectly constructed: it omitted required manifest fields, so the loader rejected it before parsing the deeply nested metadata. The test now uses the valid `manifest_for(root)` fixture and replaces optional metadata with 1,200 nested arrays, so it reaches the intended JSON recursion boundary. This correction has not yet been rerun; do not report the suite as passing.
+
+### Agent Fabric PR #32
+Workflow #46913882591 executed the portable Rust gates. Root `cargo check --locked --all-targets` passed. Root default tests passed (observed suite: 343 tests). Root `reference-pq` tests passed (observed suites: 363 core, 1 adversarial, 5 ACVP; all passed). The root formatting gate failed on five files: `federation_transport_consumer.rs`, `federation_trust_fixture.rs`, `agent_mesh.rs`, `federation_contracts.rs`, and `lib_v2.rs`. Root Clippy failed on `clippy::too_many_arguments` in the existing compatibility constructor `trust_commitment_payload`; a narrowly scoped documented allow was added afterward, not yet validated.
+
+The separate `agent-fabric-runtime` job passed `cargo metadata --locked` but failed `cargo fmt --all -- --check` on `agent-fabric/src/lib.rs`, `synergy-node/src/bin/agent-fabric-stdio.rs`, and `synergy-node/src/main.rs`; compile, tests, and Clippy were skipped. A one-time workflow was added to apply pinned Rust 1.85 formatting to both the root and node-runtime workspaces and push only formatting changes to the Draft branch. Its run and commit have not yet been verified.
+
+The Solidity core job in #46913882580 passed static M2 policy verification and strict PQ-EVM compilation. The Rust core job passed check and default tests, then Clippy stopped the gate; later reference-PQ tests nevertheless passed because the workflow continues through all gates.
+
+### Evidence interpretation
+The current blocker is no longer an unavailable runner. CI has started executing. The main Rust code compiles and its observed default/PQ test suites pass, but lint and formatting gates remain. The Agent Fabric runtime crate still lacks a compile/test result because formatting short-circuited its job. Meta-OS Python syntax compilation passes; its single failing test is being corrected. None of this constitutes an end-to-end distributed worker execution test. All PRs remain Draft; no merge or production readiness claim is justified.
