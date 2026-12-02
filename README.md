@@ -12,7 +12,7 @@
 | E2E-tested edges | **0** |
 | Uncontracted candidate components | **2** |
 | Observed contract / lifecycle risks | **3** |
-| Current open PRs in owner inventory | **549** (14 priority PRs enriched in the trading-product audit; 122 PRs inventoried in AI Language + BQT) |
+| Historical open-PR discovery (2026-11-20) | **549** (14 priority PRs enriched in the trading-product audit; 122 PRs inventoried in AI Language + BQT) |
 | Security blockers | **4 P0 + 1 P1** |
 | Historical branch refs (2026-11-20) | **1,294 across 92 repositories; refresh pending for 115** |
 | Live branch SHA coverage | **1,294 / 1,294** |
@@ -85,7 +85,7 @@ Historical counts in older sections and dated reports remain provenance snapshot
 > - [ Federation Backlog V2](registry/FEDERATION_BACKLOG.json)
 > - [ Federation Maturity Gate](integration/federation_maturity_gate.py)
 > - [ Federation Security Blockers](registry/SECURITY_BLOCKERS.json)
-> - [ Атлас 92 репозиториев](docs/SYNERGY_REPOSITORY_ATLAS.md)
+> - [Исторический атлас 92 репозиториев](docs/SYNERGY_REPOSITORY_ATLAS.md)
 > - [ Targeted new-repository source audit — 11/17](docs/NEW_REPOSITORY_SOURCE_AUDIT_2026-11-20.md)
 > - [ Repository Registry](registry/SYNERGY_REPOSITORIES.json)
 > - [ Authority Registry](registry/AUTHORITY_REGISTRY.json)
