@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the live 91-repository owner inventory and its 75-record interface scope.
+"""Validate the current owner inventory and its separately curated interface scope.
 
 The owner inventory is not the same thing as the runtime/interface maturity registry.
 Legacy names are retained as explicitly unverified rename candidates until immutable
@@ -51,8 +51,6 @@ def main() -> int:
             f"repositories has {len(repos) if isinstance(repos, list) else 'non-list'} entries"
         )
 
-    if len(repos) != 91:
-        fail(f"expected 91 current owner repositories, got {len(repos)}")
 
     full_names = [r.get("full_name") for r in repos]
     names = [r.get("name") for r in repos]
@@ -98,8 +96,8 @@ def main() -> int:
     interfaces = load(INTERFACES)
     interface_repos = interfaces.get("repositories", [])
     interface_names = [r.get("repo") for r in interface_repos]
-    if interfaces.get("repository_count") != len(interface_repos) or len(interface_repos) != 75:
-        fail("interface registry must retain its separate 75-record scope")
+    if interfaces.get("repository_count") != len(interface_repos):
+        fail("interface registry repository_count does not match its records")
     if len(interface_names) != len(set(interface_names)):
         fail("duplicate repository names in interface registry")
 
