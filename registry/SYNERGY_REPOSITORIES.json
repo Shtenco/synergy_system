@@ -318,7 +318,7 @@
       "domain": "INTELLIGENCE_AGENTS",
       "role": "Substantive runtime; live marketplace operation remains gated and needs end-to-end production checks.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -331,7 +331,7 @@
       "domain": "INTELLIGENCE_AGENTS",
       "role": "README-only on main; compare with other memory projects before consolidation.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -434,7 +434,7 @@
       "domain": "INTELLIGENCE_AGENTS",
       "role": "Keep as constrained browser execution primitive; not a full autonomous browser agent.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -777,7 +777,7 @@
       "domain": "SCIENCE_RESEARCH",
       "role": "Canonical EML home; distinguish proof, identity, bounded search, heuristic and empirical evidence.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1345,7 +1345,7 @@
       "domain": "INTELLIGENCE_AGENTS",
       "role": "Strategic governed knowledge asset; 136 sources registered, 48 GitHub records checked; full ingestion not verified.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1463,7 +1463,7 @@
       "domain": "INFRA_NETWORK_SECURITY",
       "role": "CI covers syntax/docs only; delivery semantics require integration verification.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1476,7 +1476,7 @@
       "domain": "INTELLIGENCE_AGENTS",
       "role": "Prototype only; exact-key persistence, not semantic long-term memory.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1489,7 +1489,7 @@
       "domain": "INTELLIGENCE_AGENTS",
       "role": "Allowlist prototype; real sandbox execution not tested.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1502,7 +1502,7 @@
       "domain": "TRADING_MARKET_INTELLIGENCE",
       "role": "Keep as validation control; no live-order profitability claim.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1515,7 +1515,7 @@
       "domain": "SCIENCE_RESEARCH",
       "role": "Depends on upstream binary-network experiment; not independent.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1528,7 +1528,7 @@
       "domain": "SCIENCE_RESEARCH",
       "role": "Small Digits dataset; no universal acceleration claim.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1541,7 +1541,7 @@
       "domain": "INTELLIGENCE_AGENTS",
       "role": "Synthetic catalogue only; no large real repository evaluation.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1554,7 +1554,7 @@
       "domain": "SCIENCE_RESEARCH",
       "role": "No paid GPU cloud bills; calculator/local CPU measurements only.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1567,7 +1567,7 @@
       "domain": "SCIENCE_RESEARCH",
       "role": "Tiny Shakespeare short runs; not production LLM evidence.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1580,7 +1580,7 @@
       "domain": "INFRA_NETWORK_SECURITY",
       "role": "Local replicas only; combine evidence with recovery and retry labs, not code automatically.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1593,7 +1593,7 @@
       "domain": "INTELLIGENCE_AGENTS",
       "role": "Synthetic retrieval; no real LLM generation proven.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1606,7 +1606,7 @@
       "domain": "SCIENCE_RESEARCH",
       "role": "Limited UCI datasets; no production validation.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1619,7 +1619,7 @@
       "domain": "INTELLIGENCE_AGENTS",
       "role": "Cost model only; no independent live agents.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1632,7 +1632,7 @@
       "domain": "SCIENCE_RESEARCH",
       "role": "Local machine measurements only.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1645,7 +1645,7 @@
       "domain": "INTELLIGENCE_AGENTS",
       "role": "Synthetic retrieval diagnostic; no live end-to-end RAG.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1658,7 +1658,7 @@
       "domain": "SCIENCE_RESEARCH",
       "role": "Local HTTP experiment; benchmark only, no production SLA.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1671,7 +1671,7 @@
       "domain": "SCIENCE_RESEARCH",
       "role": "Specific bounded dataset/configuration only.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     },
@@ -1684,7 +1684,7 @@
       "domain": "INFRA_NETWORK_SECURITY",
       "role": "Local service restart experiment; not production cluster.",
       "federation_parent": null,
-      "classification_basis": "Synced from Shtenco/synergy/registry/repos.json on 2026-12-02; owner inventory classification only, not proof of runtime dependency or integration.",
+      "classification_basis": "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
       "readme_federation_passport": false,
       "readme_deep_pass": "PENDING"
     }
