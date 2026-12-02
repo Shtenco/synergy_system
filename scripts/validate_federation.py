@@ -25,6 +25,7 @@ ALLOWED_CLASSIFICATION_BASES = {
     "architectural documentation classification; not proof of runtime dependency",
     "renamed repository lineage; revalidate README passport, active branches and runtime dependency before marking complete",
     "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
+    "targeted source/branch/CI review on 2026-11-20; branch evidence does not imply merged main runtime or deployment",
 }
 ALLOWED_DEEP_PASS = {"COMPLETE", "PENDING_RENAME_REVALIDATION", "PENDING"}
 
@@ -75,8 +76,8 @@ def main() -> int:
             fail(f"{r['name']} has an unknown readme_deep_pass status")
         if r["readme_deep_pass"] == "PENDING_RENAME_REVALIDATION" and not r.get("classification_basis", "").startswith("renamed repository lineage"):
             fail(f"{r['name']} is pending rename review without rename-lineage classification")
-        if r["readme_deep_pass"] == "PENDING" and not r.get("classification_basis", "").startswith("provisional inventory classification"):
-            fail(f"{r['name']} is pending initial review without provisional classification")
+        if r["readme_deep_pass"] == "PENDING" and not r.get("classification_basis", "").startswith(("provisional inventory classification", "targeted source/branch/CI review")):
+            fail(f"{r['name']} is pending initial review without a provisional or targeted-review classification")
 
     expected = {
         "Shtenco/synergy_system",
