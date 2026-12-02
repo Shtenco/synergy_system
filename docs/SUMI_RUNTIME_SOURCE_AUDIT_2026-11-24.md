@@ -199,3 +199,10 @@ Latest Agent Fabric branch head after the lease-generation changes: `9b92595be8d
 - Agent Fabric tests now also assert that generation-zero V3 commitments can be audited but cannot authorize execution, and that legacy TaskLease JSON defaults the new field to zero. These additions are uncompiled/unexecuted.
 - Meta-OS PR #31 now bounds JSON integer tokens (20 digits) and float tokens (64 characters), rejects overflow-to-infinity such as `1e9999`, and converts excessive nesting recursion into a controlled manifest error. Regression tests cover those cases. Latest inspected head: `47680eff70766d0956c395650f20e5ebfd9e59a4`. Python tests remain unexecuted.
 - No PR was merged. All three workstreams remain Draft and unvalidated by executable CI at this checkpoint.
+
+
+## 12. Meta-OS parser correction and CI gate — 2026-12-02
+
+A follow-up source audit of Meta-OS PR #31 found that the earlier numeric-parser patch had inserted literal `\\n` text between the `json.loads` keyword arguments. This made `runtime/orchestrator.py` syntactically invalid despite the intended parser logic. Corrected the source in commit `7a065ba20a9808e93e4d37f824442b5f2c2eabac`; subsequent GitHub source retrieval confirms the parser arguments are separated by actual line breaks. This is a concrete source-review escape that was not caught by the previous checkpoint.
+
+Added `.github/workflows/metaos-python-tests.yml` on the PR branch, with Python 3.12, `compileall -q runtime tests`, and `pytest -q`. Latest branch head: `5d49455707823c8ad51c543ee7c7f08bfa8970b3`. No workflow run is available for this head at inspection time, so compilation and tests remain unverified. The PR remains Draft. This incident elevates executable CI validation from a release recommendation to a mandatory merge gate.
