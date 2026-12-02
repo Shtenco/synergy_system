@@ -108,7 +108,7 @@
         "enable secret scanning and CI/pre-commit secret detection"
       ],
       "inspection_note": "Literal username/password values were classified as non-placeholder; values are intentionally not reproduced. Broker-side validity, use and revocation were not tested or verified.",
-      "last_reaudited": "2026-11-20",
+      "last_reaudited": "2026-12-02",
       "external_rotation_verified": false,
       "priority": "P0",
       "main_tree_present": true,
@@ -129,7 +129,7 @@
       "deployment_blocked": true,
       "federation_promotion_blocked": true,
       "priority": "P1",
-      "main_tree_present": false,
+      "main_tree_present": true,
       "external_exposure_verified": false,
       "findings": [
         "API routes have no authentication or authorization; the repository documents the API as a local development adapter only.",
@@ -142,7 +142,7 @@
         "Namespace source identity by repository ID plus normalized path and immutable revision; add collision and multi-repository regression tests.",
         "Add security tests and obtain exact-head CI with executed steps before promotion."
       ],
-      "last_reaudited": "2026-11-20",
+      "last_reaudited": "2026-12-02",
       "external_rotation_verified": false
     }
   ]
