@@ -750,7 +750,8 @@
       "consumes": [],
       "runtime_out": [],
       "runtime_in": [],
-      "interface_status": "EXTERNAL_RUNTIME_PENDING"
+      "interface_status": "SECURITY_BLOCKED",
+      "security_blocker": "P0: non-placeholder broker API credentials committed in source; rotation/revocation and history remediation unverified."
     },
     {
       "repo": "Shtenco/synergy_algotrading_graph_system",
@@ -1260,26 +1261,27 @@
     {
       "repo": "Shtenco/synergy_hierarchical_cognitive_memory_architecture",
       "domain": "AI_MEMORY",
-      "role": "Provider-independent hierarchical cognitive memory research component: L0 system core, budgeted context retrieval, L2 graph/FTS/vector retrieval and L3 content-addressed source provenance. Candidate only; no cross-repository runtime contract is yet registered.",
+      "role": "Implemented provider-independent hierarchical cognitive memory runtime candidate; no cross-repository runtime contract is registered. API and repository-ingestion isolation controls remain security blockers.",
       "federation_parent": "Shtenco/synergy_system",
       "authorities_owned": [],
       "produces": [],
       "consumes": [],
       "runtime_out": [],
       "runtime_in": [],
-      "interface_status": "ARCHITECTURAL_ONLY"
+      "interface_status": "SECURITY_BLOCKED",
+      "security_blocker": "P1: unauthenticated local API, symlink/out-of-root ingestion risk, and cross-repository source-identity collision."
     },
     {
       "repo": "Shtenco/synergy_long_term_harness",
       "domain": "INTELLIGENCE_AGENTS",
-      "role": "Исследовательский harness долгосрочной памяти и маршрутизации агентов; текущий main содержит README-only, реализация присутствует в неосновных ветках.",
+      "role": "README-only research harness on main; implementation exists only in non-main branches and is not a current runtime component.",
       "federation_parent": null,
       "authorities_owned": [],
       "produces": [],
       "consumes": [],
       "runtime_out": [],
       "runtime_in": [],
-      "interface_status": "ARCHITECTURAL_ONLY"
+      "interface_status": "DOCUMENTATION_ONLY"
     },
     {
       "repo": "Shtenco/synergy_market_graph",
