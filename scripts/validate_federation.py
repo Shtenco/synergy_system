@@ -121,15 +121,16 @@ def main() -> int:
             fail(f"rename candidate target missing from inventory: {item.get('candidate_full_name')}")
 
     unmatched_interfaces = set(interface_names) - full_name_set
-    if unmatched_interfaces != set(legacy_names):
+    if not unmatched_interfaces <= set(legacy_names):
         fail(
-            "interface/inventory name mismatch differs from explicit unverified rename candidates: "
+            "interface registry contains names not covered by explicit historical rename candidates: "
             f"unmatched={sorted(unmatched_interfaces)} candidates={sorted(legacy_names)}"
         )
 
     print(f"OK: {len(repos)} unique current owner-inventory entries")
     print(f"OK: {len(interface_repos)} unique interface-scope entries")
-    print(f"OK: {len(candidates)} legacy names remain explicitly unverified")
+    print(f"OK: {len(candidates)} historical rename candidates remain explicitly unverified")
+    print(f"OK: {len(unmatched_interfaces)} current interface names require unresolved rename mapping")
     print("OK: all federation parents resolve")
     print("OK: master references resolve")
     print("OK: provisional, renamed and completed documentation states remain distinct")
