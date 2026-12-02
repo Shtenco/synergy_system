@@ -206,3 +206,12 @@ Latest Agent Fabric branch head after the lease-generation changes: `9b92595be8d
 A follow-up source audit of Meta-OS PR #31 found that the earlier numeric-parser patch had inserted literal `\\n` text between the `json.loads` keyword arguments. This made `runtime/orchestrator.py` syntactically invalid despite the intended parser logic. Corrected the source in commit `7a065ba20a9808e93e4d37f824442b5f2c2eabac`; subsequent GitHub source retrieval confirms the parser arguments are separated by actual line breaks. This is a concrete source-review escape that was not caught by the previous checkpoint.
 
 Added `.github/workflows/metaos-python-tests.yml` on the PR branch, with Python 3.12, `compileall -q runtime tests`, and `pytest -q`. Latest branch head: `5d49455707823c8ad51c543ee7c7f08bfa8970b3`. No workflow run is available for this head at inspection time, so compilation and tests remain unverified. The PR remains Draft. This incident elevates executable CI validation from a release recommendation to a mandatory merge gate.
+
+
+## 13. Agent Fabric epoch-poisoning correction — 2026-12-02
+
+Source review found that `SwarmScheduler::lease_until()` invoked `expire_leases(epoch)` before checking whether the requested task had an eligible worker. Since the stdio method accepts an epoch from its caller, a rejected request with a far-future epoch could advance `last_epoch` and expire unrelated leases before returning failure.
+
+PR #32 now stages admission without mutation: it checks the task and current floor, rejects an already-active task, selects a worker while treating only leases expired at the proposed epoch as reclaimable, and obtains the next generation before committing lease pruning, insertion, epoch floor and generation. Failed admission does not mutate scheduler state. Regression test `rejected_future_epoch_request_does_not_poison_scheduler_clock` submits an impossible task at epoch 1,000,000 and then verifies a valid task at epoch 7 is still admitted with generation 1.
+
+The fix does not create a trusted clock. `task/lease` and `leases/expire` still accept caller-supplied epochs; those methods must be restricted to a trusted local control plane and ultimately replaced/bound to a consensus-backed monotonic epoch authority. Stdio remains explicitly non-network-facing and must not be exposed to untrusted clients. Latest Agent Fabric branch head: `5038660748c34bb437bde952e063500a22131a11`. No Actions run is available for this head; Rust build/test/Clippy remain unverified.
