@@ -231,3 +231,9 @@ The Solidity core job in #46913882580 passed static M2 policy verification and s
 
 ### Evidence interpretation
 The current blocker is no longer an unavailable runner. CI has started executing. The main Rust code compiles and its observed default/PQ test suites pass, but lint and formatting gates remain. The Agent Fabric runtime crate still lacks a compile/test result because formatting short-circuited its job. Meta-OS Python syntax compilation passes; its single failing test is being corrected. None of this constitutes an end-to-end distributed worker execution test. All PRs remain Draft; no merge or production readiness claim is justified.
+
+
+### Post-CI test fixture correction — 2026-12-02
+Meta-OS's deep-nesting regression was corrected to use the complete `manifest_for(root)` fixture, inject 1,200 nested arrays into the optional metadata field, and assert that the JSON marker is replaced exactly once. Latest test source commit: `bd380c748a65ac623f15ec79fc66d4fc53ab6572`. This fixes the fixture's early rejection at required-field validation; a fresh CI result is still required to confirm the intended `RecursionError` handling path.
+
+The Rust `trust_commitment_payload` Clippy finding was addressed with a narrow, documented `#[allow(clippy::too_many_arguments)]` on the existing compatibility constructor to avoid changing its public call signature. The one-time rustfmt workflow was adjusted to run from the PR event and format both workspaces, committing only formatting-only changes. Neither follow-up has yet been validated by a fresh CI run.
