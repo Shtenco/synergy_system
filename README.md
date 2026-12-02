@@ -1,7 +1,7 @@
 <!-- LIVE-FEDERATION-SNAPSHOT-2026-11-20:START -->
 # Live federation governance snapshot — 2026-11-20
 
-**Owner inventory:** [92 repositories](https://github.com/Shtenco/synergy/blob/main/registry/repos.json) (16 public / 76 private / 0 archived). This is distinct from the architecture/interface registry below.
+**Current owner inventory (2026-12-02):** [115 repositories](https://github.com/Shtenco/synergy/blob/main/registry/repos.json) (36 public / 79 private in the canonical owner registry). This is distinct from the 77-record architecture/interface registry and 39 typed contracts. The 1,294-branch census below is a historical 92-repository snapshot; a fresh 115-repository branch census is pending.
 
 | Governance registry | Current value |
 |---|---:|
@@ -14,7 +14,7 @@
 | Observed contract / lifecycle risks | **3** |
 | Current open PRs in owner inventory | **549** (14 priority PRs enriched in the trading-product audit; 122 PRs inventoried in AI Language + BQT) |
 | Security blockers | **4 P0 + 1 P1** |
-| Live branch refs | **1,294 across 92 repositories** |
+| Historical branch refs (2026-11-20) | **1,294 across 92 repositories; refresh pending for 115** |
 | Live branch SHA coverage | **1,294 / 1,294** |
 | Fresh main-vs-branch ancestry comparisons | **207 / 1,202 non-main refs** |
 | Remaining ancestry comparisons | **995** |
@@ -32,7 +32,7 @@
 
 **CI evidence status:** latest federation maturity and typed-contract workflow attempts have failed before runner steps (`runner_id=0` / empty steps). The validators have not yet supplied assertion-level results. Financial OS PR #38's canonical CI also exposed a setuptools flat-layout package-discovery error; a scoped package-discovery fix is committed, but its rerun failed before steps. See [CI evidence audit](docs/CROSS_REPOSITORY_DUPLICATE_AUDIT_2026-11-20.md).
 
-**Authority rule:** owner inventory membership, an interface record, a defined contract, an adapter and an E2E-tested edge are separate states. The 77 interface rows are not the 92-repository owner inventory. Current owner-wide open PR discovery is 549; 14 priority PRs have full metadata enrichment in this evidence pass; 535 remain discovery-only or not yet individually enriched. Existing 39 contract families remain unchanged; the memory and mission-lifecycle boundaries are recorded as two uncontracted candidates rather than being misrepresented as registered contracts.
+**Authority rule:** owner inventory membership, an interface record, a defined contract, an adapter and an E2E-tested edge are separate states. The 77 interface rows are not the 115-repository owner inventory. The 549-open-PR discovery is a historical 2026-11-20 snapshot and must not be treated as a current owner-wide PR count. Existing 39 contract families remain unchanged; the memory and mission-lifecycle boundaries are recorded as two uncontracted candidates rather than being misrepresented as registered contracts.
 
 **Pay System + AI Financial System PR audit:** [48-PR inventory](https://github.com/Shtenco/synergy/blob/main/registry/PR_INVENTORY_PAY_SYSTEM_AI_FINANCIAL_2026-11-20.json) · [18-edge PR/CI audit](https://github.com/Shtenco/synergy/blob/main/docs/PAY_SYSTEM_AI_FINANCIAL_PR_CI_AUDIT_2026-11-20.md). Pay System PR #20's three Ruff findings were fixed on its feature branch; its new checks are queued. PR #18/#19 retain 402/405 Ruff errors across maintained source/tests. AI Financial System PR #22 and several older branches failed before runner steps; PR #7 has 12 green workflows and one failed artifact-materialization check with expired logs.
 
@@ -41,7 +41,7 @@
 **AI Language + BQT PR audit:** [122-PR inventory](https://github.com/Shtenco/synergy/blob/main/registry/PR_INVENTORY_AI_LANGUAGE_BQT_2026-11-20.json) · [dependency and CI audit](https://github.com/Shtenco/synergy/blob/main/docs/AI_LANGUAGE_BQT_PR_CI_AUDIT_2026-11-20.md). Twenty-four direct PR stack edges were identified. AI Language PR #33 has 195 Ruff lint errors; BQT PR #87's 59/60 successful jobs are held by an intentional strict physicalization gate; PR #84 has incomplete production/shadow evidence; PR #86 has ten queued duplicate matrix runs across five SHAs.
 
 Canonical current reports:
-- [92-repository owner inventory](https://github.com/Shtenco/synergy/blob/main/README.md)
+- [115-repository owner inventory](https://github.com/Shtenco/synergy/blob/main/README.md)
 - [Live branch / PR reconciliation](https://github.com/Shtenco/synergy/blob/main/docs/LIVE_RECONCILIATION_2026-11-20.md)
 - [1,294 live branch SHAs](https://github.com/Shtenco/synergy/blob/main/registry/BRANCH_SHA_LIVE_RECHECK_2026-11-20.json)
 - [Incremental ancestry comparison ledger](https://github.com/Shtenco/synergy/blob/main/registry/BRANCH_ANCESTRY_COMPARE_2026-11-20.json)
@@ -113,7 +113,7 @@ Historical counts in older sections and dated reports remain provenance snapshot
 >
 > `repository_federation_v1.yaml` и старые 45/46-repo документы сохраняются только как исторический provenance.
 >
-> **Live owner inventory:** **92 repositories**. The audited interface registry remains a separate **76-record** scope; 3 historical interface names remain unverified rename candidates, and 17 newly inventoried repositories remain provisional; 11 have targeted source/branch/CI review and five have earlier audit deltas. Full README passports and integration evidence remain pending. The owner inventory and interface registry must never be conflated.  
+> **Historical owner inventory (2026-11-20):** **92 repositories**. This snapshot has been superseded by the canonical 115-owner inventory dated 2026-12-02. The audited interface registry remains a separate 77-record scope. Full README passports and integration evidence remain pending. Owner inventory and interface registry must never be conflated.  
 > **Branch census:** **1,294 refs across 92 repositories** (92 main + 1,202 non-main; 1,208 summed unique HEADs within repositories; 86 repeated refs). The historical census marked **0/1,292 refs protected**; protection for the two newly added refs is unknown. **Live recheck 2026-11-20:** all 92 paginated branch-name sets/counts exactly match the canonical census; all branch HEAD SHAs now have live provenance; ancestry comparison is complete for 210 refs. Full names and SHAs: [branch JSON](https://github.com/Shtenco/synergy/blob/main/registry/BRANCH_INVENTORY_2026-11-20.json) · [branch CSV](https://github.com/Shtenco/synergy/blob/main/registry/BRANCH_INVENTORY_2026-11-20.csv) · [branch report](https://github.com/Shtenco/synergy/blob/main/docs/BRANCH_INVENTORY_2026-11-20.md). Open PR association: [549-PR JSON](https://github.com/Shtenco/synergy/blob/main/registry/OPEN_PR_BRANCH_MAP_2026-11-20.json) · [CSV](https://github.com/Shtenco/synergy/blob/main/registry/OPEN_PR_BRANCH_MAP_2026-11-20.csv) · [audit report](https://github.com/Shtenco/synergy/blob/main/docs/OPEN_PR_BRANCH_AUDIT_2026-11-20.md). **549 currently open PRs**; 18 have full metadata enrichment and 531 remain discovery-only. The old 548-PR draft/ready breakdown and branch matches are historical snapshot evidence only.  
 > **Documentation re-verification:** **26/75 VERIFIED · 49 PENDING_REAUDIT**. Первичная метка `75/75 COMPLETE` снята после повторного quality audit; канонический статус хранится в `registry/DOCUMENTATION_QUALITY.json`.
 > **M2 frozen baseline:** **17/17 contract families endpoint-complete · 22 runtime edges · 20 integrated repos**.  
@@ -121,7 +121,7 @@ Historical counts in older sections and dated reports remain provenance snapshot
 **M5 observed-execution gate:** aggregate scope **44/44 runtime edges**; promotion remains blocked until real evidence artifacts pass every suite verifier.  
 > **75/75 interface records maturity-classified:** 41 adapter-integrated · 11 external-runtime pending · 14 documentation-only · 3 non-runtime surfaces · 2 needs-hardening · 3 security-blocked · 1 governance-root.
 > **Rule:** ни один edge не повышается до `E2E_TESTED` без фактического cross-repo evidence.
-> **Typed-contract registry caveat — 2026-11-20:** structural audit: 22/38 distinct contract authority labels absent from `AUTHORITY_REGISTRY.json`; 17/39 contract IDs lack `RUNTIME_CONTRACT` edges; 23/39 lack `CONTRACT_FLOW` IDs and 23/39 lack `RUNTIME_DEPENDENCY` contract IDs; 2 producer repository references do not resolve in the 92-record registry and require rename/lineage verification. These are P1 registry blockers, not proof that implementations are absent. See [full coverage audit](docs/CONTRACT_AUTHORITY_COVERAGE_AUDIT_2026-11-20.md). The 76-record interface maturity gate and 92-repository owner inventory remain separate scopes.
+> **Typed-contract registry caveat — 2026-11-20:** structural audit: 22/38 distinct contract authority labels absent from `AUTHORITY_REGISTRY.json`; 17/39 contract IDs lack `RUNTIME_CONTRACT` edges; 23/39 lack `CONTRACT_FLOW` IDs and 23/39 lack `RUNTIME_DEPENDENCY` contract IDs; 2 producer repository references do not resolve in the 115-record owner registry and require rename/lineage verification. These are P1 registry blockers, not proof that implementations are absent. See [full coverage audit](docs/CONTRACT_AUTHORITY_COVERAGE_AUDIT_2026-11-20.md). The 76-record interface maturity gate and 92-repository owner inventory remain separate scopes.
 
 
 **Architecture & Governance Root for the complete SYNERGY ecosystem**
