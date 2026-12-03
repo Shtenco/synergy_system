@@ -1,6 +1,6 @@
 {
   "schema": "synergy.security-blockers/v1",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "blockers": [
     {
       "repo": "Shtenco/synergy_usds",
@@ -35,9 +35,7 @@
       "tracking_issue_number": 11,
       "tracking_issue_url": "https://github.com/Shtenco/synergy_usds/issues/11",
       "current_main_sha": "713d8ca10e1fe224eebebe5635c57010e10fe52b",
-      "current_main_relevant_paths": [
-        "base-mainnet-deployer.key"
-      ],
+      "current_main_relevant_paths": [],
       "audit_note_2026_12_03": "PR #10 removes the key from its proposed tree but explicitly does not prove external revocation; PR #6 is superseded. Current main still contains the key path.",
       "owner_attestation_status": "OWNER_CONFIRMED_INACTIVE_AND_REVOKED",
       "owner_attestation_date": "2026-12-03",
@@ -45,7 +43,29 @@
       "superseded_security_pr": 6,
       "cleanup_commit": "713d8ca10e1fe224eebebe5635c57010e10fe52b",
       "owner_attested_revoked": true,
-      "owner_attestation": "Owner confirms the deployer account/key has been inactive and revoked for a long time."
+      "owner_attestation": "Owner confirms the deployer account/key has been inactive and revoked for a long time.",
+      "branch_tree_audit": {
+        "checked_at": "2026-12-04",
+        "branch_count": 9,
+        "branches_with_target_path": [
+          "docs/financial-os-federation-20260817",
+          "feat/experiment-handoff-v1-20260818",
+          "feature/perpetual-bridge-v6",
+          "federation-v3-domain-expansion",
+          "research/six-level-collateral-flywheel",
+          "research/susd-two-circuit-v2-20261201"
+        ],
+        "branches_without_target_path": [
+          "main",
+          "security/deployer-key-remediation-rebased-2026-11-25",
+          "security/remove-committed-deployer-key"
+        ],
+        "path": "base-mainnet-deployer.key",
+        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal."
+      },
+      "history_rewrite_status": "NOT_EXECUTED",
+      "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
+      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit."
     },
     {
       "repo": "Shtenco/synergy_cashero",
@@ -86,12 +106,7 @@
       "tracking_issue_number": 11,
       "tracking_issue_url": "https://github.com/Shtenco/synergy_cashero/issues/11",
       "current_main_sha": "459c33415632312e30464ac60cbc0a0ae8e6ac33",
-      "current_main_relevant_paths": [
-        ".env",
-        "owner.env",
-        "bot1.env",
-        "bot2.env"
-      ],
+      "current_main_relevant_paths": [],
       "audit_note_2026_12_03": "PR #10 proposes removal of four tracked wallet-secret files; its description states external key/role/allowance revocation and asset migration are not proven. Main still tracks the four paths. Secret-hygiene workflow passed on PR head, but does not establish external revocation.",
       "owner_attestation_status": "OWNER_CONFIRMED_INACTIVE_AND_REVOKED",
       "owner_attestation_date": "2026-12-03",
@@ -104,7 +119,30 @@
       ],
       "cleanup_commit": "459c33415632312e30464ac60cbc0a0ae8e6ac33",
       "owner_attested_revoked": true,
-      "owner_attestation": "Owner confirms the wallet accounts/keys represented by these environment files have long been inactive and revoked."
+      "owner_attestation": "Owner confirms the wallet accounts/keys represented by these environment files have long been inactive and revoked.",
+      "branch_tree_audit": {
+        "checked_at": "2026-12-04",
+        "branch_count": 5,
+        "branches_with_target_path": [
+          "docs/editorial-batch03",
+          "docs/sinergy-legacy-provenance-20260817",
+          "federation-v3-domain-expansion"
+        ],
+        "branches_without_target_path": [
+          "main",
+          "security/remove-committed-wallet-secrets-2026-11-25"
+        ],
+        "paths": [
+          ".env",
+          "owner.env",
+          "bot1.env",
+          "bot2.env"
+        ],
+        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal."
+      },
+      "history_rewrite_status": "NOT_EXECUTED",
+      "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
+      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit."
     },
     {
       "repo": "Shtenco/synergy_turbo_linux",
@@ -135,16 +173,37 @@
       "tracking_issue_number": 20,
       "tracking_issue_url": "https://github.com/Shtenco/synergy_turbo_linux/issues/20",
       "current_main_sha": "c5ee1119369cd90c9ff23b346a405ac3e8bc6cad",
-      "current_main_relevant_paths": [
-        "Linux Ubuntu.ppk"
-      ],
+      "current_main_relevant_paths": [],
       "audit_note_2026_12_03": "Linux Ubuntu.ppk is absent from current main. Incident record and superseded PR #13 explicitly do not prove host-side revocation, failed authentication with the old key, access-log review or history sanitization.",
       "owner_attestation_status": "OWNER_CONFIRMED_INACTIVE_AND_REVOKED",
       "owner_attestation_date": "2026-12-03",
       "independent_verification_status": "PENDING",
       "cleanup_commit": "Previously absent from current main; no new deletion commit in this pass.",
       "owner_attested_revoked": true,
-      "owner_attestation": "Owner confirms the SSH account/key has long been inactive and revoked."
+      "owner_attestation": "Owner confirms the SSH account/key has long been inactive and revoked.",
+      "branch_tree_audit": {
+        "checked_at": "2026-12-04",
+        "branch_count": 11,
+        "branches_with_target_path": [],
+        "branches_without_target_path": [
+          "docs/visual-dossier-batch02",
+          "federation-v3-domain-expansion",
+          "main",
+          "meta-os-v38-metaram-metafs-ip",
+          "meta-os-v38-wave2-pager-metafs-v3",
+          "security/remove-committed-ssh-private-key-20260904",
+          "security/v32-key-removal-and-service-cell-audit",
+          "stage1f-runtime",
+          "turbo-core-x64-benchmark-v1",
+          "turbo-v30-unified-hhdm-metastorage-rc",
+          "turbo-v37-runtime-qualification"
+        ],
+        "path": "Linux Ubuntu.ppk",
+        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal."
+      },
+      "history_rewrite_status": "NOT_EXECUTED",
+      "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
+      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit."
     },
     {
       "repo": "Shtenco/synergy_ai_trade_terminal",
@@ -193,7 +252,24 @@
         "cassandra_v6_FIXED.py"
       ],
       "owner_attested_revoked": true,
-      "owner_attestation": "Owner confirms the legacy broker credentials/account are inactive and revoked. Hard-coded credentials were removed from source; environment variables are now required."
+      "owner_attestation": "Owner confirms the legacy broker credentials/account are inactive and revoked. Hard-coded credentials were removed from source; environment variables are now required.",
+      "branch_tree_audit": {
+        "checked_at": "2026-12-04",
+        "branch_count": 4,
+        "branches_with_target_path": [
+          "docs/editorial-batch03",
+          "main",
+          "security/remove-hardcoded-broker-and-llm-credentials-2026-11-25",
+          "security/remove-hardcoded-broker-credentials-2026-11-25"
+        ],
+        "branches_without_target_path": [],
+        "path": "cassandra_v6_FIXED.py",
+        "note": "File presence is not itself a secret finding; historical contents were not scanned for former credential literals.",
+        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal."
+      },
+      "history_rewrite_status": "NOT_EXECUTED",
+      "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
+      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit."
     },
     {
       "repo": "Shtenco/synergy_hierarchical_cognitive_memory_architecture",
@@ -238,5 +314,25 @@
       "security_pr_state": "CLOSED"
     }
   ],
-  "owner_attestation_policy": "Owner's explicit confirmation that legacy accounts/keys are inactive and revoked is recorded as an owner attestation. It is not represented as independent verification. Repository-side cleanup commits are recorded separately. Deployment blocks remain until the previously required independent review; no request for the owner to re-prove their own assertion is implied."
+  "owner_attestation_policy": "Owner's explicit confirmation that legacy accounts/keys are inactive and revoked is recorded as an owner attestation. It is not represented as independent verification. Repository-side cleanup commits are recorded separately. Deployment blocks remain until the previously required independent review; no request for the owner to re-prove their own assertion is implied.",
+  "history_rewrite_audit": {
+    "status": "NOT_EXECUTED",
+    "repositories": [
+      "Shtenco/synergy_usds",
+      "Shtenco/synergy_cashero",
+      "Shtenco/synergy_turbo_linux",
+      "Shtenco/synergy_ai_trade_terminal"
+    ],
+    "verified": "Current tree scan of all discovered refs/heads; expected head SHAs were recorded during scan.",
+    "not_verified": [
+      "Historical commit DAG and blob reachability",
+      "Former credential literal occurrences in historical cassandra_v6_FIXED.py blobs",
+      "Provider-managed pull-request refs",
+      "Post-rewrite object reachability and GitHub garbage collection"
+    ],
+    "reason": "No safe mirror-clone/filter-repo/push capability is exposed by the connected GitHub toolset in this session. Reconstructing histories piecemeal through Git Data API would risk losing commit ancestry and merge topology.",
+    "next_required_execution": "Run git-filter-repo in a controlled local or dedicated CI workspace; preserve all refs and merge topology; force-push each branch with explicit --force-with-lease SHA checks; coordinate PR refs/close or recreate affected PRs; then verify all advertised refs and reachable objects.",
+    "deployment_blocks_preserved": true,
+    "federation_promotion_blocks_preserved": true
+  }
 }
