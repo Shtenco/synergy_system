@@ -1,6 +1,6 @@
 {
   "schema": "synergy.security-blockers/v1",
-  "as_of": "2026-11-20",
+  "as_of": "2026-12-03",
   "blockers": [
     {
       "repo": "Shtenco/synergy_usds",
@@ -17,19 +17,32 @@
         "enable secret scanning",
         "verify dependents no longer use old credential"
       ],
-      "last_reaudited": "2026-11-20",
+      "last_reaudited": "2026-12-03",
       "external_rotation_verified": false,
       "priority": "P0",
       "main_tree_present": true,
-      "security_pr": 6,
-      "security_pr_state": "OPEN_READY_FOR_REVIEW",
+      "security_pr": 10,
+      "security_pr_state": "OPEN_DRAFT_UNMERGED",
       "security_pr_changed_files": [
         ".gitignore",
         "SECURITY_KEY_ROTATION.md"
       ],
       "security_pr_branch_still_contains_key": true,
       "security_pr_removes_key_file": false,
-      "rotation_or_revocation_evidence": false
+      "rotation_or_revocation_evidence": false,
+      "accountable_owner": "Shtenco",
+      "accountable_owner_github": "https://github.com/Shtenco",
+      "tracking_issue_number": 11,
+      "tracking_issue_url": "https://github.com/Shtenco/synergy_usds/issues/11",
+      "current_main_sha": "0234edac62492ceff8af8195506aa1cef672ada1",
+      "current_main_relevant_paths": [
+        "base-mainnet-deployer.key"
+      ],
+      "audit_note_2026_12_03": "PR #10 removes the key from its proposed tree but explicitly does not prove external revocation; PR #6 is superseded. Current main still contains the key path.",
+      "owner_attestation_status": "OWNER_REPORTED_REVOKED_PENDING_INDEPENDENT_VERIFICATION",
+      "owner_attestation_date": "2026-12-03",
+      "independent_verification_status": "PENDING",
+      "superseded_security_pr": 6
     },
     {
       "repo": "Shtenco/synergy_cashero",
@@ -49,7 +62,7 @@
         "verify bots/contracts/deployments no longer depend on old credentials before unblocking"
       ],
       "inspection_note": "Values were inspected only to classify placeholder vs non-placeholder material; secret values are intentionally not reproduced in documentation or registry.",
-      "last_reaudited": "2026-11-20",
+      "last_reaudited": "2026-12-03",
       "external_rotation_verified": false,
       "priority": "P0",
       "main_tree_present": true,
@@ -64,7 +77,28 @@
         6,
         8
       ],
-      "rotation_or_revocation_evidence": false
+      "rotation_or_revocation_evidence": false,
+      "accountable_owner": "Shtenco",
+      "accountable_owner_github": "https://github.com/Shtenco",
+      "tracking_issue_number": 11,
+      "tracking_issue_url": "https://github.com/Shtenco/synergy_cashero/issues/11",
+      "current_main_sha": "4be5080ccf7516e3130ed2b7a53b95a32cdf57fd",
+      "current_main_relevant_paths": [
+        ".env",
+        "owner.env",
+        "bot1.env",
+        "bot2.env"
+      ],
+      "audit_note_2026_12_03": "PR #10 proposes removal of four tracked wallet-secret files; its description states external key/role/allowance revocation and asset migration are not proven. Main still tracks the four paths. Secret-hygiene workflow passed on PR head, but does not establish external revocation.",
+      "owner_attestation_status": "OWNER_REPORTED_REVOKED_PENDING_INDEPENDENT_VERIFICATION",
+      "owner_attestation_date": "2026-12-03",
+      "independent_verification_status": "PENDING",
+      "security_pr": 10,
+      "security_pr_state": "OPEN_DRAFT_UNMERGED",
+      "superseded_or_unrelated_prs": [
+        6,
+        8
+      ]
     },
     {
       "repo": "Shtenco/synergy_turbo_linux",
@@ -81,15 +115,25 @@
         "use external secret store",
         "enable secret scanning"
       ],
-      "last_reaudited": "2026-11-20",
+      "last_reaudited": "2026-12-03",
       "external_rotation_verified": false,
       "priority": "P0",
-      "main_tree_present": true,
+      "main_tree_present": false,
       "security_pr": 13,
-      "security_pr_state": "OPEN_DRAFT",
+      "security_pr_state": "CLOSED_SUPERSEDED",
       "security_pr_branch_removes_key_file": true,
       "security_pr_merged": false,
-      "rotation_or_revocation_evidence": false
+      "rotation_or_revocation_evidence": false,
+      "accountable_owner": "Shtenco",
+      "accountable_owner_github": "https://github.com/Shtenco",
+      "tracking_issue_number": 20,
+      "tracking_issue_url": "https://github.com/Shtenco/synergy_turbo_linux/issues/20",
+      "current_main_sha": "c5ee1119369cd90c9ff23b346a405ac3e8bc6cad",
+      "current_main_relevant_paths": [],
+      "audit_note_2026_12_03": "Linux Ubuntu.ppk is absent from current main. Incident record and superseded PR #13 explicitly do not prove host-side revocation, failed authentication with the old key, access-log review or history sanitization.",
+      "owner_attestation_status": "OWNER_REPORTED_REVOKED_PENDING_INDEPENDENT_VERIFICATION",
+      "owner_attestation_date": "2026-12-03",
+      "independent_verification_status": "PENDING"
     },
     {
       "repo": "Shtenco/synergy_ai_trade_terminal",
@@ -108,7 +152,7 @@
         "enable secret scanning and CI/pre-commit secret detection"
       ],
       "inspection_note": "Literal username/password values were classified as non-placeholder; values are intentionally not reproduced. Broker-side validity, use and revocation were not tested or verified.",
-      "last_reaudited": "2026-12-02",
+      "last_reaudited": "2026-12-03",
       "external_rotation_verified": false,
       "priority": "P0",
       "main_tree_present": true,
@@ -117,7 +161,24 @@
       ],
       "security_remediation_pr": null,
       "related_open_prs": [],
-      "rotation_or_revocation_evidence": false
+      "rotation_or_revocation_evidence": false,
+      "accountable_owner": "Shtenco",
+      "accountable_owner_github": "https://github.com/Shtenco",
+      "tracking_issue_number": 7,
+      "tracking_issue_url": "https://github.com/Shtenco/synergy_ai_trade_terminal/issues/7",
+      "current_main_sha": "e53064ec6741dce47ee10a5f30b798c0cf4daa2a",
+      "current_main_relevant_paths": [
+        "cassandra_v6_FIXED.py"
+      ],
+      "audit_note_2026_12_03": "PRs #5 and #6 propose source-side credential removal/default-deny changes but remain unmerged; both state broker-side rotation/session revocation are not proven. Current main still contains the source file named by the finding.",
+      "owner_attestation_status": "OWNER_REPORTED_REVOKED_PENDING_INDEPENDENT_VERIFICATION",
+      "owner_attestation_date": "2026-12-03",
+      "independent_verification_status": "PENDING",
+      "security_prs": [
+        5,
+        6
+      ],
+      "security_pr_state": "OPEN_DRAFT_UNMERGED"
     },
     {
       "repo": "Shtenco/synergy_hierarchical_cognitive_memory_architecture",
@@ -142,8 +203,25 @@
         "Namespace source identity by repository ID plus normalized path and immutable revision; add collision and multi-repository regression tests.",
         "Add security tests and obtain exact-head CI with executed steps before promotion."
       ],
-      "last_reaudited": "2026-12-02",
-      "external_rotation_verified": false
+      "last_reaudited": "2026-12-03",
+      "external_rotation_verified": false,
+      "accountable_owner": "Shtenco",
+      "accountable_owner_github": "https://github.com/Shtenco",
+      "tracking_issue_number": 9,
+      "tracking_issue_url": "https://github.com/Shtenco/synergy_hierarchical_cognitive_memory_architecture/issues/9",
+      "current_main_sha": "8c23bcb41199f89bb9afb57ca5e0766787154fd",
+      "current_main_relevant_paths": [
+        "docs/SECURITY.md",
+        "data/security_path_findings.json"
+      ],
+      "audit_note_2026_12_03": "This is a production API/path-isolation/source-identity blocker, not a credential-rotation blocker. PR #1 is closed; current SECURITY.md keeps API local-only pending controls. Issue #9 tracks closure.",
+      "owner_attestation_status": "NOT_APPLICABLE_NO_KEY_ROTATION",
+      "owner_attestation_date": "2026-12-03",
+      "rotation_or_revocation_evidence": false,
+      "independent_verification_status": "PENDING",
+      "security_pr": 1,
+      "security_pr_state": "CLOSED"
     }
-  ]
+  ],
+  "owner_attestation_policy": "Owner statements are recorded as attestations only; they do not set external_rotation_verified=true. Deployment blocks remain until independent evidence review."
 }
