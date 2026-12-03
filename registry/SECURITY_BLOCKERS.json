@@ -61,7 +61,18 @@
           "security/remove-committed-deployer-key"
         ],
         "path": "base-mainnet-deployer.key",
-        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal."
+        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal.",
+        "branch_head_shas": {
+          "docs/financial-os-federation-20260817": "668fc08a9fc446f597589a2281654022a95de6eb",
+          "feat/experiment-handoff-v1-20260818": "221ba2b8f85ffde140b39110f4205af2e2aa3d4a",
+          "feature/perpetual-bridge-v6": "178ee1d2b6111dd0f42be1c065f4722747ab36d4",
+          "federation-v3-domain-expansion": "0d6c57f2d164f928a6a296591373105906464420",
+          "main": "713d8ca10e1fe224eebebe5635c57010e10fe52b",
+          "research/six-level-collateral-flywheel": "8fcc31e087c4728a43901216f4c6525bc211add6",
+          "research/susd-two-circuit-v2-20261201": "2385b93b39bfce17447031a8fc22399a6db3ad52",
+          "security/deployer-key-remediation-rebased-2026-11-25": "3b9896da783b7ba9fc6c75a084acbe4292fa672d",
+          "security/remove-committed-deployer-key": "9554fcdace121599e37ed2b70b7deae04df2a8d3"
+        }
       },
       "history_rewrite_status": "NOT_EXECUTED",
       "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
@@ -138,7 +149,14 @@
           "bot1.env",
           "bot2.env"
         ],
-        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal."
+        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal.",
+        "branch_head_shas": {
+          "docs/editorial-batch03": "cd48aa7425bd566b0db473b140ebe10193611c39",
+          "docs/sinergy-legacy-provenance-20260817": "2515c8f8b9c30978537a262fc0a4125f0ff27d01",
+          "federation-v3-domain-expansion": "fd1d862094f868a7ceb0b6bf64007c551d6d55a0",
+          "main": "459c33415632312e30464ac60cbc0a0ae8e6ac33",
+          "security/remove-committed-wallet-secrets-2026-11-25": "37efc706410125abc68fac04f225b86a52ccd041"
+        }
       },
       "history_rewrite_status": "NOT_EXECUTED",
       "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
@@ -199,7 +217,20 @@
           "turbo-v37-runtime-qualification"
         ],
         "path": "Linux Ubuntu.ppk",
-        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal."
+        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal.",
+        "branch_head_shas": {
+          "docs/visual-dossier-batch02": "5bba5d82ab78c778bc93418144060fe4380b215c",
+          "federation-v3-domain-expansion": "c1d2e11272ff4a1a396dc819e9875bd952475e30",
+          "main": "c5ee1119369cd90c9ff23b346a405ac3e8bc6cad",
+          "meta-os-v38-metaram-metafs-ip": "df4bfb775508646a70a435b140eec7afb442a334",
+          "meta-os-v38-wave2-pager-metafs-v3": "90b38304893083c1a65f905cb8b7d5b5e7214e0b",
+          "security/remove-committed-ssh-private-key-20260904": "006cd6b48dbf4be8b6f2003f66240dc662e67126",
+          "security/v32-key-removal-and-service-cell-audit": "192927b8b030d0b0a0aa9e6a148580331f02e323",
+          "stage1f-runtime": "c79859111e67d401e1e7a39e58c6aac0d4116ce4",
+          "turbo-core-x64-benchmark-v1": "c2e5649b20b187a2abb56cd7690fee5d1574ea6e",
+          "turbo-v30-unified-hhdm-metastorage-rc": "b9680a64de83fc3397bd16f7e08e1bf77c4ed7e6",
+          "turbo-v37-runtime-qualification": "48c355df47513f6a2750a4062f0dcdc249fe7070"
+        }
       },
       "history_rewrite_status": "NOT_EXECUTED",
       "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
@@ -265,7 +296,13 @@
         "branches_without_target_path": [],
         "path": "cassandra_v6_FIXED.py",
         "note": "File presence is not itself a secret finding; historical contents were not scanned for former credential literals.",
-        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal."
+        "scope": "All listed refs/heads current trees via recursive Git tree API; no historical commit/blob traversal.",
+        "branch_head_shas": {
+          "docs/editorial-batch03": "fd9a05f425ee836a3534b77f67b8763d87501904",
+          "main": "2114c60f42ca5a8c21bd02efc79d1fbbf3bf607f",
+          "security/remove-hardcoded-broker-and-llm-credentials-2026-11-25": "1c77b9156c8d772bd862b22b5a021823f9758d29",
+          "security/remove-hardcoded-broker-credentials-2026-11-25": "1ec3fd581ceb427b7c96ee2bd341f2af362b47f7"
+        }
       },
       "history_rewrite_status": "NOT_EXECUTED",
       "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
@@ -333,6 +370,8 @@
     "reason": "No safe mirror-clone/filter-repo/push capability is exposed by the connected GitHub toolset in this session. Reconstructing histories piecemeal through Git Data API would risk losing commit ancestry and merge topology.",
     "next_required_execution": "Run git-filter-repo in a controlled local or dedicated CI workspace; preserve all refs and merge topology; force-push each branch with explicit --force-with-lease SHA checks; coordinate PR refs/close or recreate affected PRs; then verify all advertised refs and reachable objects.",
     "deployment_blocks_preserved": true,
-    "federation_promotion_blocks_preserved": true
+    "federation_promotion_blocks_preserved": true,
+    "branch_refs_checked": 29,
+    "expected_head_shas_recorded": true
   }
 }
