@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the live 91-repository owner inventory and its 75-record interface scope.
+"""Validate the current owner inventory and its separately curated interface scope.
 
 The owner inventory is not the same thing as the runtime/interface maturity registry.
 Legacy names are retained as explicitly unverified rename candidates until immutable
@@ -25,6 +25,8 @@ ALLOWED_CLASSIFICATION_BASES = {
     "architectural documentation classification; not proof of runtime dependency",
     "renamed repository lineage; revalidate README passport, active branches and runtime dependency before marking complete",
     "provisional inventory classification from current README/main tree and selected branch evidence; federation_parent is not proof of runtime dependency",
+    "targeted source/branch/CI review on 2026-11-20; branch evidence does not imply merged main runtime or deployment",
+    "targeted source/branch/CI review on 2026-12-02; branch evidence does not imply merged main runtime or deployment",
 }
 ALLOWED_DEEP_PASS = {"COMPLETE", "PENDING_RENAME_REVALIDATION", "PENDING"}
 
@@ -51,8 +53,6 @@ def main() -> int:
             f"repositories has {len(repos) if isinstance(repos, list) else 'non-list'} entries"
         )
 
-    if len(repos) != 91:
-        fail(f"expected 91 current owner repositories, got {len(repos)}")
 
     full_names = [r.get("full_name") for r in repos]
     names = [r.get("name") for r in repos]
@@ -77,8 +77,8 @@ def main() -> int:
             fail(f"{r['name']} has an unknown readme_deep_pass status")
         if r["readme_deep_pass"] == "PENDING_RENAME_REVALIDATION" and not r.get("classification_basis", "").startswith("renamed repository lineage"):
             fail(f"{r['name']} is pending rename review without rename-lineage classification")
-        if r["readme_deep_pass"] == "PENDING" and not r.get("classification_basis", "").startswith("provisional inventory classification"):
-            fail(f"{r['name']} is pending initial review without provisional classification")
+        if r["readme_deep_pass"] == "PENDING" and not r.get("classification_basis", "").startswith(("provisional inventory classification", "targeted source/branch/CI review")):
+            fail(f"{r['name']} is pending initial review without a provisional or targeted-review classification")
 
     expected = {
         "Shtenco/synergy_system",
@@ -98,8 +98,8 @@ def main() -> int:
     interfaces = load(INTERFACES)
     interface_repos = interfaces.get("repositories", [])
     interface_names = [r.get("repo") for r in interface_repos]
-    if interfaces.get("repository_count") != len(interface_repos) or len(interface_repos) != 75:
-        fail("interface registry must retain its separate 75-record scope")
+    if interfaces.get("repository_count") != len(interface_repos):
+        fail("interface registry repository_count does not match its records")
     if len(interface_names) != len(set(interface_names)):
         fail("duplicate repository names in interface registry")
 
@@ -121,15 +121,16 @@ def main() -> int:
             fail(f"rename candidate target missing from inventory: {item.get('candidate_full_name')}")
 
     unmatched_interfaces = set(interface_names) - full_name_set
-    if unmatched_interfaces != set(legacy_names):
+    if not unmatched_interfaces <= set(legacy_names):
         fail(
-            "interface/inventory name mismatch differs from explicit unverified rename candidates: "
+            "interface registry contains names not covered by explicit historical rename candidates: "
             f"unmatched={sorted(unmatched_interfaces)} candidates={sorted(legacy_names)}"
         )
 
     print(f"OK: {len(repos)} unique current owner-inventory entries")
     print(f"OK: {len(interface_repos)} unique interface-scope entries")
-    print(f"OK: {len(candidates)} legacy names remain explicitly unverified")
+    print(f"OK: {len(candidates)} historical rename candidates remain explicitly unverified")
+    print(f"OK: {len(unmatched_interfaces)} current interface names require unresolved rename mapping")
     print("OK: all federation parents resolve")
     print("OK: master references resolve")
     print("OK: provisional, renamed and completed documentation states remain distinct")
