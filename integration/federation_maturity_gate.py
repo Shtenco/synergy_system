@@ -10,14 +10,29 @@ def load(name:str):
     return json.loads((REG/name).read_text(encoding="utf-8"))
 
 def main()->int:
-    owner_inventory=load("SYNERGY_REPOSITORIES.json")
-    owner_repos=owner_inventory.get("repositories",[])
-    if len(owner_repos)!=91 or owner_inventory.get("repository_count")!=91:
-        print("OWNER INVENTORY GATE: FAIL",len(owner_repos),owner_inventory.get("repository_count"))
-        return 1
-    if len({r.get("full_name") for r in owner_repos})!=91:
-        print("OWNER INVENTORY GATE: duplicate/missing full_name")
-        return 1
+    errors = []
+    inventory = load("SYNERGY_REPOSITORIES.json")
+    portfolio = load("SYNERGY_115_ASSOCIATIVE_MAP_2026-12-02.json")
+
+    def repository_names(document, name_key, count_key):
+        entries = document["repositories"]
+        names = [row.get(name_key) for row in entries]
+        if (not names or len(names) != document.get(count_key)
+                or any(not isinstance(name, str) or not name.startswith("Shtenco/")
+                       or not name.removeprefix("Shtenco/") for name in names)
+                or len(set(names)) != len(names)):
+            errors.append(f"invalid repository identities or count in {document['schema']}")
+        return set(names)
+
+    owners = repository_names(inventory, "full_name", "repository_count")
+    portfolio_names = repository_names(portfolio, "repository", "live_owner_inventory_count")
+    # The dated expansion records the previous inventory and its exact delta.
+    additions = portfolio["newly_discovered_since_previous_registry"]
+    initial = portfolio_names - set(additions)
+    if (len(initial) != portfolio["previous_registry_count"] or not initial <= owners
+            or owners - portfolio_names or len(set(additions)) != len(additions)
+            or not set(additions) <= portfolio_names):
+        errors.append("owner inventory does not match the baseline of the dated portfolio expansion")
 
     interfaces=load("REPOSITORY_INTERFACES.json")
     contracts=load("CONTRACT_REGISTRY.json")
@@ -25,13 +40,10 @@ def main()->int:
     backlog=load("FEDERATION_BACKLOG.json")
     security=load("SECURITY_BLOCKERS.json")
 
-    errors=[]
-    repos=interfaces.get("repositories",[])
-    if len(repos)!=75 or interfaces.get("repository_count")!=75:
-        errors.append(f"repository count mismatch: {len(repos)} / {interfaces.get('repository_count')}")
-    names=[r.get("repo") for r in repos]
-    if len(set(names))!=75:
-        errors.append("repository names are not unique")
+    repos = interfaces["repositories"]
+    names = repository_names(interfaces, "repo", "repository_count")
+    if names - owners:
+        errors.append(f"interface repositories missing from inventory: {sorted(names - owners)}")
 
     allowed=set(interfaces.get("interface_status_vocabulary",[]))
     if not allowed:
@@ -80,6 +92,11 @@ def main()->int:
     non_integrated=set(names)-integrated
     backlog_entries=backlog.get("entries",[])
     backlog_names={x.get("repo") for x in backlog_entries}
+    if backlog.get("repository_count") != len(names) or len(backlog_names) != len(backlog_entries):
+        errors.append("backlog scope or number of unique entries is inconsistent")
+    interface_status = {row["repo"]: row["interface_status"] for row in repos}
+    if any(row.get("maturity_status") != interface_status.get(row["repo"]) for row in backlog_entries):
+        errors.append("backlog maturity status differs from interface status")
     if backlog_names!=non_integrated:
         errors.append(f"backlog/non-integrated set mismatch: missing={sorted(non_integrated-backlog_names)} extra={sorted(backlog_names-non_integrated)}")
     if backlog.get("integrated_count")!=len(integrated) or backlog.get("non_integrated_count")!=len(non_integrated):
