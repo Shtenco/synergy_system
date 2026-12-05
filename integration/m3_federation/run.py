@@ -297,9 +297,14 @@ def real_economy_path() -> None:
         policy_version="gov-m3",
     )
     intent = payment_intent_from_funding_authorization(
-        auth, payer="treasury", payee="spv", amount="80"
+        auth, payer="treasury", payee="spv", amount="80",
+        payer_jurisdiction="KZ", payee_jurisdiction="KG",
+        idempotency_key="m3-agro-funding-installment-1",
     )
     assert intent.amount == Decimal("80")
+    assert intent.source_asset == intent.target_asset == auth["currency"]
+    assert intent.execution_mode.value == "paper"
+    assert intent.metadata["funding_authorization_id"] == str(auth["authorization_id"])
     witness("synergy_project", "synergy_pay_system", "synergy.economy.funding-authorization/v1", "Pay built a bounded PaymentIntent from the exact Capital Governance authorization")
 
 
