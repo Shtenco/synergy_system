@@ -17,6 +17,10 @@ def generate():
     cr = load("registry/CONTRACT_REGISTRY.json")
     dg = load("registry/DEPENDENCY_GRAPH.json")
     current = load("registry/REPOSITORY_INTERFACES.json")
+    blocked = {
+        entry["repo"] for entry in load("registry/SECURITY_BLOCKERS.json")["blockers"]
+        if entry["status"] != "RESOLVED" and entry.get("federation_promotion_blocked")
+    }
 
     # The interface registry is an intentional federation subset of the owner inventory.
     # Keep its scope explicit: adding an owner repository does not silently add it as a
@@ -72,7 +76,9 @@ def generate():
         out_edges = runtime_out.get(full_name, [])
         in_edges = runtime_in.get(full_name, [])
 
-        if out_edges or in_edges:
+        if full_name in blocked:
+            status = "SECURITY_BLOCKED"
+        elif out_edges or in_edges:
             status = "ADAPTER_INTEGRATED"
         elif any(x["status"] == "IMPLEMENTED" for x in [*produced, *consumed]):
             status = "PARTIAL_IMPLEMENTATION"

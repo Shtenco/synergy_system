@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-05",
+  "source_selection": "Files fetched by commit from each suite lock. Each input blob was verified with git hash-object. Partial source materialization, no full Git checkouts or HEAD lock check. No production effects.",
+  "m4_wave5": {
+    "all_pass": true,
+    "edge_witness_count": 2,
+    "edge_witnesses": [
+      {
+        "contract_id": "synergy.app.store-source-evidence/v1",
+        "evidence": "Meta-OS consumed exact source verification hashes without build/publication promotion",
+        "from": "Shtenco/synergy_app",
+        "to": "Shtenco/synergy_meta_os"
+      },
+      {
+        "contract_id": "synergy.app.superapp-surface/v1",
+        "evidence": "Meta-OS consumed exact super-app source surface hashes without deployment promotion",
+        "from": "Shtenco/sinergy_super_app",
+        "to": "Shtenco/synergy_meta_os"
+      }
+    ],
+    "generated_at": "2026-12-05T16:49:08.712661+00:00",
+    "lock_repository_count": 3,
+    "lock_sha256": "48ff4c2822529756502838c901a3394963d4b63b06bb3cf3b0673ce3ccdad3e7",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "results": [
+      {
+        "error": null,
+        "name": "store-source",
+        "status": "PASS"
+      },
+      {
+        "error": null,
+        "name": "superapp-surface",
+        "status": "PASS"
+      }
+    ],
+    "schema": "synergy.m4-wave5-evidence/v1"
+  },
+  "m3_real_economy": {
+    "status": "FAILED_AT_PAYMENT_INTENT_CONSTRUCTION",
+    "observed_before_failure": [
+      {
+        "from": "Shtenco/synergy_agi_nexus",
+        "to": "Shtenco/synergy_eurasian",
+        "contract_id": "synergy.ai.proposal/v1",
+        "evidence": "Eurasian consumed the exact NEXUS economy advisory without gaining funding authority"
+      },
+      {
+        "from": "Shtenco/synergy_eurasian",
+        "to": "Shtenco/synergy_project",
+        "contract_id": "synergy.economy.project-proposal/v1",
+        "evidence": "Capital Governance validated the exact Eurasian project proposal"
+      }
+    ],
+    "missing_fields": [
+      "idempotency_key",
+      "payer_id",
+      "payee_id",
+      "source_asset",
+      "target_asset",
+      "payer_jurisdiction",
+      "payee_jurisdiction"
+    ]
+  },
+  "m5_promotion": false
+}
