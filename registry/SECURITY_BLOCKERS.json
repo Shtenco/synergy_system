@@ -1,6 +1,6 @@
 {
   "schema": "synergy.security-blockers/v1",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-06",
   "blockers": [
     {
       "repo": "Shtenco/synergy_usds",
@@ -17,7 +17,7 @@
         "enable secret scanning",
         "verify dependents no longer use old credential"
       ],
-      "last_reaudited": "2026-12-03",
+      "last_reaudited": "2026-12-06",
       "external_rotation_verified": false,
       "priority": "P0",
       "main_tree_present": false,
@@ -74,9 +74,33 @@
           "security/remove-committed-deployer-key": "9554fcdace121599e37ed2b70b7deae04df2a8d3"
         }
       },
-      "history_rewrite_status": "NOT_EXECUTED",
+      "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
       "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
-      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit."
+      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
+      "current_recheck_2026_12_06": {
+        "exact_head": "3b9896da783b7ba9fc6c75a084acbe4292fa672d",
+        "pr": 10,
+        "pr_state": "OPEN_DRAFT_UNMERGED",
+        "ci": {
+          "run_id": 45515260778,
+          "conclusion": "failure",
+          "retry_conclusion": "failure",
+          "steps": "unavailable",
+          "logs": "404"
+        },
+        "external_rotation_verified": false,
+        "owner_attestation_recorded": true,
+        "independent_verification": "PENDING",
+        "local_history_rewrite": {
+          "status": "DIAGNOSTIC_NOT_PUBLISH_READY",
+          "ref_count": 26,
+          "ref_names_preserved": true,
+          "rewritten_ref_tips": 26,
+          "target_path_absent": true,
+          "fsck": "PASS",
+          "callback": "not_used_path_removal_only"
+        }
+      }
     },
     {
       "repo": "Shtenco/synergy_cashero",
@@ -96,7 +120,7 @@
         "verify bots/contracts/deployments no longer depend on old credentials before unblocking"
       ],
       "inspection_note": "Values were inspected only to classify placeholder vs non-placeholder material; secret values are intentionally not reproduced in documentation or registry.",
-      "last_reaudited": "2026-12-03",
+      "last_reaudited": "2026-12-06",
       "external_rotation_verified": false,
       "priority": "P0",
       "main_tree_present": false,
@@ -158,9 +182,31 @@
           "security/remove-committed-wallet-secrets-2026-11-25": "37efc706410125abc68fac04f225b86a52ccd041"
         }
       },
-      "history_rewrite_status": "NOT_EXECUTED",
+      "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
       "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
-      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit."
+      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
+      "current_recheck_2026_12_06": {
+        "exact_head": "37efc706410125abc68fac04f225b86a52ccd041",
+        "pr": 10,
+        "pr_state": "OPEN_DRAFT_UNMERGED",
+        "ci": {
+          "run_id": 45498923978,
+          "conclusion": "success",
+          "check": "Secret hygiene"
+        },
+        "external_rotation_verified": false,
+        "owner_attestation_recorded": true,
+        "independent_verification": "PENDING",
+        "local_history_rewrite": {
+          "status": "DIAGNOSTIC_NOT_PUBLISH_READY",
+          "ref_count": 17,
+          "ref_names_preserved": true,
+          "rewritten_ref_tips": 17,
+          "secret_paths_absent": true,
+          "fsck": "PASS",
+          "callback": "three consecutive redaction passes still reported matches; over-redaction/idempotence issue unresolved"
+        }
+      }
     },
     {
       "repo": "Shtenco/synergy_turbo_linux",
@@ -177,7 +223,7 @@
         "use external secret store",
         "enable secret scanning"
       ],
-      "last_reaudited": "2026-12-03",
+      "last_reaudited": "2026-12-06",
       "external_rotation_verified": false,
       "priority": "P0",
       "main_tree_present": false,
@@ -232,9 +278,29 @@
           "turbo-v37-runtime-qualification": "48c355df47513f6a2750a4062f0dcdc249fe7070"
         }
       },
-      "history_rewrite_status": "NOT_EXECUTED",
+      "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
       "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
-      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit."
+      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
+      "current_recheck_2026_12_06": {
+        "exact_head": "192927b8b030d0b0a0aa9e6a148580331f02e323",
+        "pr": 16,
+        "pr_state": "OPEN_DRAFT_UNMERGED",
+        "ci": {
+          "exact_head_runs": "none found"
+        },
+        "external_rotation_verified": false,
+        "owner_attestation_recorded": true,
+        "independent_verification": "PENDING",
+        "local_history_rewrite": {
+          "status": "DIAGNOSTIC_NOT_PUBLISH_READY",
+          "ref_count": 37,
+          "ref_names_preserved": true,
+          "rewritten_ref_tips": 37,
+          "target_path_absent": true,
+          "fsck": "PASS",
+          "callback": "not independently revalidated after Cashero stopped the callback-validation pass"
+        }
+      }
     },
     {
       "repo": "Shtenco/synergy_ai_trade_terminal",
@@ -253,7 +319,7 @@
         "enable secret scanning and CI/pre-commit secret detection"
       ],
       "inspection_note": "Literal username/password values were classified as non-placeholder; values are intentionally not reproduced. Broker-side validity, use and revocation were not tested or verified.",
-      "last_reaudited": "2026-12-03",
+      "last_reaudited": "2026-12-06",
       "external_rotation_verified": false,
       "priority": "P0",
       "main_tree_present": false,
@@ -304,9 +370,40 @@
           "security/remove-hardcoded-broker-credentials-2026-11-25": "1ec3fd581ceb427b7c96ee2bd341f2af362b47f7"
         }
       },
-      "history_rewrite_status": "NOT_EXECUTED",
+      "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
       "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
-      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit."
+      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
+      "current_recheck_2026_12_06": {
+        "exact_heads": [
+          {
+            "pr": 5,
+            "sha": "1c77b9156c8d772bd862b22b5a021823f9758d29",
+            "run_id": 45498737127,
+            "conclusion": "failure",
+            "retry": "failure"
+          },
+          {
+            "pr": 6,
+            "sha": "1ec3fd581ceb427b7c96ee2bd341f2af362b47f7",
+            "run_id": 45499332026,
+            "conclusion": "failure",
+            "retry": "failure"
+          }
+        ],
+        "pr_state": "OPEN_DRAFTS_UNMERGED",
+        "ci_logs": "unavailable; GitHub log endpoints returned 404",
+        "external_rotation_verified": false,
+        "owner_attestation_recorded": true,
+        "independent_verification": "PENDING",
+        "local_history_rewrite": {
+          "status": "DIAGNOSTIC_NOT_PUBLISH_READY",
+          "ref_count": 12,
+          "ref_names_preserved": true,
+          "rewritten_ref_tips": 12,
+          "fsck": "PASS",
+          "callback": "not independently revalidated after Cashero stopped the callback-validation pass"
+        }
+      }
     },
     {
       "repo": "Shtenco/synergy_hierarchical_cognitive_memory_architecture",
@@ -331,7 +428,7 @@
         "Namespace source identity by repository ID plus normalized path and immutable revision; add collision and multi-repository regression tests.",
         "Add security tests and obtain exact-head CI with executed steps before promotion."
       ],
-      "last_reaudited": "2026-12-03",
+      "last_reaudited": "2026-12-06",
       "external_rotation_verified": false,
       "accountable_owner": "Shtenco",
       "accountable_owner_github": "https://github.com/Shtenco",
@@ -347,31 +444,53 @@
       "owner_attestation_date": "2026-12-03",
       "rotation_or_revocation_evidence": false,
       "independent_verification_status": "PENDING",
-      "security_pr": 1,
-      "security_pr_state": "CLOSED"
+      "security_pr": 7,
+      "security_pr_state": "OPEN_DRAFT_UNMERGED",
+      "current_recheck_2026_12_06": {
+        "exact_head": "88d646b810236fc92676b8836f13bfc3cebfa32e",
+        "pr": 7,
+        "pr_state": "OPEN_DRAFT_UNMERGED",
+        "push": "normal fast-forward accepted; workflow file omitted so no OAuth workflow scope was required",
+        "authorization_fix_in_pr": true,
+        "local_verification": "full suite 70 passed, 1 skipped; focused authorization 18 passed; compileall and diff checks passed",
+        "ci": {
+          "run_id": 47627607224,
+          "conclusion": "failure",
+          "retry_conclusion": "failure",
+          "steps": "unavailable",
+          "logs": "404"
+        },
+        "independent_review": "PENDING",
+        "deployment_blocked": true
+      },
+      "current_pr_head": "88d646b810236fc92676b8836f13bfc3cebfa32e",
+      "audit_note_2026_12_06": "PR #7 now carries path-containment, source namespace isolation, and per-namespace API authorization at exact head 88d646b810236fc92676b8836f13bfc3cebfa32e. Exact-head CI and retry failed without steps/logs; independent review is pending. The default branch remains blocked."
     }
   ],
   "owner_attestation_policy": "Owner's explicit confirmation that legacy accounts/keys are inactive and revoked is recorded as an owner attestation. It is not represented as independent verification. Repository-side cleanup commits are recorded separately. Deployment blocks remain until the previously required independent review; no request for the owner to re-prove their own assertion is implied.",
   "history_rewrite_audit": {
-    "status": "NOT_EXECUTED",
+    "status": "LOCAL_DIAGNOSTIC_PREPARATION_NOT_PUBLISH_READY",
     "repositories": [
       "Shtenco/synergy_usds",
       "Shtenco/synergy_cashero",
       "Shtenco/synergy_turbo_linux",
       "Shtenco/synergy_ai_trade_terminal"
     ],
-    "verified": "Current tree scan of all discovered refs/heads; expected head SHAs were recorded during scan.",
+    "verified": "On 2026-12-06, exact source ref SHA inventories were captured for four repositories; isolated local rewrites preserved all 92 ref names, changed all 92 tips, removed requested target paths, and passed git fsck.",
     "not_verified": [
-      "Historical commit DAG and blob reachability",
-      "Former credential literal occurrences in historical cassandra_v6_FIXED.py blobs",
-      "Provider-managed pull-request refs",
-      "Post-rewrite object reachability and GitHub garbage collection"
+      "Provider-side credential rotation/revocation",
+      "Idempotent and behavior-preserving redaction of all rewritten blobs",
+      "GitHub refs/pull/* and cached objects",
+      "forks and old clones",
+      "successful independent security review"
     ],
-    "reason": "No safe mirror-clone/filter-repo/push capability is exposed by the connected GitHub toolset in this session. Reconstructing histories piecemeal through Git Data API would risk losing commit ancestry and merge topology.",
+    "reason": "Local redaction callback validation found over-redaction/idempotence concerns in Cashero. No rewritten history was pushed. Do not publish until callbacks are corrected, full verification passes, provider-side rotation is independently evidenced, and GitHub Support cleanup is planned.",
     "next_required_execution": "Run git-filter-repo in a controlled local or dedicated CI workspace; preserve all refs and merge topology; force-push each branch with explicit --force-with-lease SHA checks; coordinate PR refs/close or recreate affected PRs; then verify all advertised refs and reachable objects.",
     "deployment_blocks_preserved": true,
     "federation_promotion_blocks_preserved": true,
     "branch_refs_checked": 29,
-    "expected_head_shas_recorded": true
+    "expected_head_shas_recorded": true,
+    "source_snapshot": "G:\\SYNERGY_HYPERGRAPH\\data\\audit_runs\\2026-12-06_security_remediation\\fresh_source_ref_sha_snapshot.json",
+    "local_rewrite_report": "G:\\SYNERGY_HYPERGRAPH\\data\\audit_runs\\2026-12-06_security_remediation\\security_history_rewrite_review_2026-12-06.json"
   }
 }
