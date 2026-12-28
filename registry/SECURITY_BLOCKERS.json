@@ -892,6 +892,14 @@
         "branch_head_tree_audit_2026_12_28",
         "open_pr_audit_2026_12_28"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "scope": [
+        "Shtenco/synergy_system"
+      ],
+      "finding": "The corrected 664-row open-PR inventory is byte-matched across local, GitHub and Drive copies. Current draft PR #57 head bbd866f3cbf24c97e7c737d1d8288958c68d5ca2 passed all four workflows; security blockers remain active.",
+      "evidence": "registry_pr_ci_2026_12_28"
     }
   ],
   "github_inventory_audit_2026_12_28": {
@@ -948,5 +956,35 @@
       "audit/GITHUB_READY_PR_CI_INVENTORY_2026-12-28.tsv",
       "audit/GITHUB_CI_GREEN_PR_REVIEW_INVENTORY_2026-12-28.tsv"
     ]
+  },
+  "registry_pr_ci_2026_12_28": {
+    "checked_head": "bbd866f3cbf24c97e7c737d1d8288958c68d5ca2",
+    "pull_request": 57,
+    "state": "OPEN_DRAFT",
+    "runs": [
+      {
+        "id": 52321417145,
+        "workflow": "Validate SYNERGY Typed Contracts",
+        "conclusion": "success"
+      },
+      {
+        "id": 52321413993,
+        "workflow": "Validate SYNERGY Federation",
+        "conclusion": "success"
+      },
+      {
+        "id": 52321413949,
+        "workflow": "SYNERGY Federation Security Gate",
+        "conclusion": "success"
+      },
+      {
+        "id": 52321413954,
+        "workflow": "SYNERGY Federation Maturity Gate",
+        "conclusion": "success"
+      }
+    ],
+    "open_pr_inventory_integrity": "GitHub and Drive raw readbacks match local 160302-byte source after replacing an earlier truncated upload.",
+    "deployment_blocks_preserved": true,
+    "federation_promotion_blocks_preserved": true
   }
 }
