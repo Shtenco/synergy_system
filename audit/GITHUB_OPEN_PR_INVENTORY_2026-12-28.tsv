@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 40076)
-Total output lines: 666
-
 repository	number	head_repo	head_ref	head_sha	base_ref	base_sha	draft	mergeable	mergeable_state	changed_files	updated_at
 Shtenco/3D_bars_market_structure	1	Shtenco/3D_bars_market_structure	turbo-stage1f-runtime	f3dd90e9fc3f675c8f0d93b55a21a1b0fe186540	main	51cb6c41ba4ddfd70d67ac99ea9537ce586843f1	true	unknown			2026-07-31T05:20:05Z
 Shtenco/dlp_solver	12	Shtenco/dlp_solver	reverse-exp-v13-qiskit-graph-probe	12118ec87685b0380e8916b92be3d8821ce33470	main	3108cb4bc487d5e2e948050d189c21c7e9d6e25e	true	unknown			2026-09-29T19:54:52Z
@@ -333,7 +330,9 @@ Shtenco/synergy_eurasian	10	Shtenco/synergy_eurasian	research/synergy-v7-economi
 Shtenco/synergy_eurasian	11	Shtenco/synergy_eurasian	research/sues-audit-v1	2a39fd05466c4cfbb494fb4127b2035dab1e7401	main	7561d90ac7d7f7fa4848ca83932e461f8f982cae	true	unknown			2026-11-06T17:29:05Z
 Shtenco/synergy_eurasian	13	Shtenco/synergy_eurasian	fix/production-hardening-2026-11-07	ae76b20a6196d547ffdd64a72cb65a2c047fc3a5	research/sues-audit-v1	2a39fd05466c4cfbb494fb4127b2035dab1e7401	false	unknown			2026-11-07T16:30:40Z
 Shtenco/synergy_eurasian	14	Shtenco/synergy_eurasian	fix/sues-hardening-clean-20261107	2088b3cfec918d4a6fdf834837630eac34890b21	research/sues-audit-v1	2a39fd05466c4cfbb494fb4127b2035dab1e7401	true	unknown			2026-11-07T16:28:25Z
-Shtenco/synergy_eurasian	16	Shtenco/synergy_eurasian	research/synergy-v6.6-foundation	f5f5ffe877820d2ba697f8eaeb026ab6890ef0f1	main	b911bb017103f122f2c75ef08b99ffebe665883d	false	unknown			2026-11-…76 tokens truncated…3f48942e678dc1cc7cbdfaf046330fc53b2b	main	b911bb017103f122f2c75ef08b99ffebe665883d	true	unknown			2026-11-15T17:48:40Z
+Shtenco/synergy_eurasian	16	Shtenco/synergy_eurasian	research/synergy-v6.6-foundation	f5f5ffe877820d2ba697f8eaeb026ab6890ef0f1	main	b911bb017103f122f2c75ef08b99ffebe665883d	false	unknown			2026-11-15T17:45:04Z
+Shtenco/synergy_eurasian	17	Shtenco/synergy_eurasian	feat/synergy-labor-economy-v1	7ae8df839c15847e68d1966136bebc4f81c75e1b	main	b911bb017103f122f2c75ef08b99ffebe665883d	true	unknown			2026-11-15T06:43:11Z
+Shtenco/synergy_eurasian	18	Shtenco/synergy_eurasian	feat/sdu-accounting-core-v2	83673f48942e678dc1cc7cbdfaf046330fc53b2b	main	b911bb017103f122f2c75ef08b99ffebe665883d	true	unknown			2026-11-15T17:48:40Z
 Shtenco/synergy_eurasian	19	Shtenco/synergy_eurasian	fix/v66-reserve-recovery-ci	1aa957927049079e79f0f38941bcf47270bb4b93	main	b911bb017103f122f2c75ef08b99ffebe665883d	true	unknown			2026-11-16T05:04:47Z
 Shtenco/synergy_financial_os	3	Shtenco/synergy_financial_os	feat/economic-cycle-trace-v1-20260818	87183399e5b7ed8b52d4529cc859bfd314c8c61c	feat/federation-governance-v2-20260818	f2c7b03ae59c785b81cefd707a6eeffd7ba545e5	true	unknown			2026-08-18T20:08:47Z
 Shtenco/synergy_financial_os	4	Shtenco/synergy_financial_os	feat/capital-authorization-v2-20260818	49a7b6d7b347095933bde025a9927692d27a248d	feat/economic-cycle-trace-v1-20260818	87183399e5b7ed8b52d4529cc859bfd314c8c61c	true	unknown			2026-08-18T20:30:33Z
@@ -664,4 +663,3 @@ Shtenco/tiimeweb_synergy_exactly_once_delivery	1	Shtenco/tiimeweb_synergy_exactl
 Shtenco/timeweb_synergy_cpu_language_model	1	Shtenco/timeweb_synergy_cpu_language_model	codex/source-manifest-fix-20261205	3fc7799dff1eabdc23068bec5dfb7c8cf7623419	main	bcde48c89e60cd0498dbf33a969d009fe6e98df8	true	unknown			2026-12-06T06:37:05Z
 Shtenco/timeweb_synergy_fault_injection_lab	1	Shtenco/timeweb_synergy_fault_injection_lab	fix/self-contained-qa-and-behavior-tests-2026-11-24	c7b35b44117d9a1247e8edaffbee260d7ce91677	main	53585459cefbc3956f1601feaaece80d68da7170	true	unknown			2026-11-24T19:37:15Z
 Shtenco/timeweb_synergy_retry_storm_lab	1	Shtenco/timeweb_synergy_retry_storm_lab	fix/retry-accounting-deadline-2026-11-24	06d1d2b68bf37c2333ccd27f8e032c819064d8d2	main	b601f79db253751e4c7d99d671420bf95d840d3c	true	unknown			2026-11-24T19:47:39Z
-
