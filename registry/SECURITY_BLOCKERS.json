@@ -1,6 +1,6 @@
 {
   "schema": "synergy.security-blockers/v1",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-28",
   "blockers": [
     {
       "repo": "Shtenco/synergy_usds",
@@ -881,6 +881,17 @@
       ],
       "finding": "Current installed-repository inventory contains 121 repositories (39 public, 82 private) and 1,675 branch refs across 1,500 unique heads. All branch refs report protected=false in the branch listing. Full paginated branch-to-SHA inventory is attached; this is not a full content/CI/merge audit.",
       "evidence": "github_inventory_audit_2026_12_28"
+    },
+    {
+      "date": "2026-12-28",
+      "scope": [
+        "Shtenco (all accessible repositories)"
+      ],
+      "finding": "Completed paginated branch-ref inventory (121 repos, 1,675 refs) and branch-head filename scan across 1,500 unique heads; scanned environment-template candidates without confirmed credential-shaped material. Audited all 664 open PRs; 127 non-drafts had 26 no-run, 71 failure, 28 all-success, and 2 cancelled workflow cases. None of 28 CI-green PRs had an independent approval; no PR was merged.",
+      "evidence": [
+        "branch_head_tree_audit_2026_12_28",
+        "open_pr_audit_2026_12_28"
+      ]
     }
   ],
   "github_inventory_audit_2026_12_28": {
@@ -898,5 +909,44 @@
     "source_artifact": "audit/GITHUB_BRANCH_HEADS_2026-12-28.tsv",
     "local_artifact": "E:\\SYNERGY\\memory\\audit_runs\\github_branch_heads_all_2026-12-28.tsv",
     "limitations": "This is a refs and protection-flag inventory only. It does not establish content/history security, CI health, merge safety, or exact ruleset state. Branch protection detail endpoints returned 403 for the integration, so protected=false on each branch listing is the available evidence."
+  },
+  "branch_head_tree_audit_2026_12_28": {
+    "repositories": 121,
+    "branch_refs": 1675,
+    "unique_branch_head_shas": 1500,
+    "recursive_trees": 1500,
+    "recursive_success": 1499,
+    "one_large_tree_recovered_by_nonrecursive_subtrees": 88,
+    "truncated_trees": 0,
+    "credential_path_candidates": 115,
+    "candidate_repositories": 22,
+    "candidate_names": "Environment example files (.env.example/.env.enterprise.example, including one newline-containing path)",
+    "candidate_content_review": "115 candidate refs reviewed. No PEM private-key block, known AWS/GitHub/Slack/live-payment token pattern, or 64-hex private-key value. Sample values were placeholders, local service URLs, or file paths; these checks do not scan every source blob or historical object.",
+    "scope": "All current branch heads; path-name heuristic plus targeted inspection of matching environment templates.",
+    "artifact": "audit/GITHUB_BRANCH_HEADS_2026-12-28.tsv and local scan summary"
+  },
+  "open_pr_audit_2026_12_28": {
+    "repositories": 121,
+    "open_prs": 664,
+    "draft_prs": 537,
+    "ready_for_review_prs": 127,
+    "exact_head_ci": {
+      "ready_prs_checked": 127,
+      "no_pr_workflow_runs": 26,
+      "failed_workflows": 71,
+      "all_returned_workflows_passed": 28,
+      "at_least_one_cancelled": 2
+    },
+    "ci_green_review_check": {
+      "prs_review_checked": 28,
+      "independent_approvals": 0,
+      "mergeable_clean": 15
+    },
+    "merge_action": "No PR merged; none of the 28 CI-green PRs had independent approval. Other non-draft PRs had no pull_request workflows, failures, or cancelled runs.",
+    "artifacts": [
+      "audit/GITHUB_OPEN_PR_INVENTORY_2026-12-28.tsv",
+      "audit/GITHUB_READY_PR_CI_INVENTORY_2026-12-28.tsv",
+      "audit/GITHUB_CI_GREEN_PR_REVIEW_INVENTORY_2026-12-28.tsv"
+    ]
   }
 }
