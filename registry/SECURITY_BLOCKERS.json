@@ -148,6 +148,25 @@
         "git_fsck": "PASS",
         "lfs": "NOT_IN_USE",
         "verification_scope": "All refs present in full mirror clone, including locally rewritten refs/pull; remote branch refs pushed. GitHub cached old commit/PR views not purged."
+      },
+      "current_recheck_2026_12_28": {
+        "exact_head": "6e46a13026d2a41c6d7ab1c247513a09abdf9001",
+        "pr": 10,
+        "pr_state": "OPEN_DRAFT_UNMERGED",
+        "ci": {
+          "run_ids": [
+            52304610069,
+            52304610316
+          ],
+          "conclusion": "failure",
+          "steps": "unavailable",
+          "logs": "404 BlobNotFound"
+        },
+        "branch_heads_rewritten": true,
+        "provider_pr_head_ref_matches_branch": true,
+        "history_rewrite_status": "PUBLISHED_BRANCH_REFS_GITHUB_SUPPORT_CACHE_CLEANUP_PENDING",
+        "external_rotation_verified": false,
+        "independent_verification": "PENDING"
       }
     },
     {
@@ -323,6 +342,24 @@
         "git_fsck": "PASS",
         "lfs": "NOT_IN_USE",
         "verification_scope": "All refs present in full mirror clone, including locally rewritten refs/pull; remote branch refs pushed. GitHub cached old commit/PR views not purged."
+      },
+      "current_recheck_2026_12_28": {
+        "exact_head": "1f43a96ea124671b902dfa266c5012a741983b0a",
+        "pr": 10,
+        "pr_state": "OPEN_DRAFT_UNMERGED",
+        "ci": {
+          "run_ids": [
+            52304666867,
+            52304666927
+          ],
+          "conclusion": "success",
+          "check": "Secret hygiene"
+        },
+        "branch_heads_rewritten": true,
+        "provider_pr_head_ref_matches_branch": true,
+        "history_rewrite_status": "PUBLISHED_BRANCH_REFS_GITHUB_SUPPORT_CACHE_CLEANUP_PENDING",
+        "external_rotation_verified": false,
+        "independent_verification": "PENDING"
       }
     },
     {
@@ -456,6 +493,19 @@
         "git_fsck": "PASS",
         "lfs": "NOT_IN_USE",
         "verification_scope": "All refs present in full mirror clone, including locally rewritten refs/pull; remote branch refs pushed. GitHub cached old commit/PR views not purged."
+      },
+      "current_recheck_2026_12_28": {
+        "exact_head": "cb30e6256b5a7d270d251a048eb2cb03dc75ea09",
+        "pr": 16,
+        "pr_state": "OPEN_DRAFT_UNMERGED",
+        "ci": {
+          "exact_head_runs": "none found"
+        },
+        "branch_heads_rewritten": true,
+        "provider_pr_head_ref_matches_branch": true,
+        "history_rewrite_status": "PUBLISHED_BRANCH_REFS_GITHUB_SUPPORT_CACHE_CLEANUP_PENDING",
+        "external_rotation_verified": false,
+        "independent_verification": "PENDING"
       }
     },
     {
@@ -617,6 +667,31 @@
         "git_fsck": "PASS",
         "lfs": "NOT_IN_USE",
         "verification_scope": "All refs present in full mirror clone, including locally rewritten refs/pull; remote branch refs pushed. GitHub cached old commit/PR views not purged."
+      },
+      "current_recheck_2026_12_28": {
+        "pull_requests": [
+          {
+            "pr": 5,
+            "head_sha": "35ff9f74ff1530c819733bce10bbc6fd7dc4b983",
+            "pr_state": "OPEN_DRAFT_UNMERGED",
+            "exact_head_runs": "none found",
+            "previous_head_ci": "failure",
+            "previous_head_logs": "404 BlobNotFound"
+          },
+          {
+            "pr": 6,
+            "head_sha": "44ed33607df2de9f05bdfc0da489b98c3f2f3ca2",
+            "pr_state": "OPEN_DRAFT_UNMERGED",
+            "exact_head_runs": "none found",
+            "previous_head_ci": "failure",
+            "previous_head_logs": "404 BlobNotFound"
+          }
+        ],
+        "branch_heads_rewritten": true,
+        "provider_pr_head_refs_match_branches": true,
+        "history_rewrite_status": "PUBLISHED_BRANCH_REFS_GITHUB_SUPPORT_CACHE_CLEANUP_PENDING",
+        "external_rotation_verified": false,
+        "independent_verification": "PENDING"
       }
     },
     {
@@ -736,6 +811,14 @@
       ],
       "finding": "Rewrote sensitive history in fresh full mirrors, verified ref-name preservation, target-path or known-literal absence, and git fsck PASS, then pushed all branch heads with exact expected-SHA leases. GitHub PR-head refs for active blocker PRs track rewritten heads; cached old commit/PR views remain pending Support cleanup. External rotation evidence and independent review are still missing, so all gates remain active.",
       "evidence": "history_rewrite_verification"
+    },
+    {
+      "date": "2026-12-28",
+      "scope": [
+        "Shtenco/synergy_system"
+      ],
+      "finding": "Latest published-history evidence was added; exact-head CI for this registry commit passed all four workflows. Target security PRs remain drafts; USDS exact-head CI failed with unavailable logs, Cashero hygiene passed, and Turbo/AI exact-head runs were not found. Deployment gates remain true.",
+      "evidence": "latest_recheck_2026_12_28"
     }
   ]
 }
