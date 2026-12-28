@@ -1,17 +1,17 @@
 {
   "schema": "synergy.federation-backlog/v2",
-  "as_of": "2026-09-29",
-  "repository_count": 75,
-  "integrated_count": 42,
-  "non_integrated_count": 33,
+  "as_of": "2026-12-02",
+  "repository_count": 77,
+  "integrated_count": 41,
+  "non_integrated_count": 36,
   "unclassified_count": 0,
   "totals": {
     "NON_RUNTIME_SURFACE": 3,
-    "DOCUMENTATION_ONLY": 14,
+    "DOCUMENTATION_ONLY": 15,
     "NEEDS_HARDENING": 2,
-    "SECURITY_BLOCKED": 2,
+    "SECURITY_BLOCKED": 5,
     "GOVERNANCE_ROOT": 1,
-    "EXTERNAL_RUNTIME_PENDING": 11
+    "EXTERNAL_RUNTIME_PENDING": 10
   },
   "entries": [
     {
@@ -223,14 +223,6 @@
       "promotion_target": "resolve blocker → isolate typed capability → consumer → tests → pinned evidence"
     },
     {
-      "repo": "Shtenco/multi_threaded_trading_robot_with_machine_learning_python",
-      "domain": "TRADING_MARKET_INTELLIGENCE",
-      "role": "Многопоточный ML-прототип торгового робота на Python.",
-      "maturity_status": "EXTERNAL_RUNTIME_PENDING",
-      "reason": "trading runtime must be isolated from broker/runtime dependencies",
-      "promotion_target": "resolve blocker → isolate typed capability → consumer → tests → pinned evidence"
-    },
-    {
       "repo": "Shtenco/quantum-trading_metatrader5",
       "domain": "TRADING_MARKET_INTELLIGENCE",
       "role": "Ранняя R&D-линия квантово-ассистированного трейдинга и интеграции с MetaTrader 5.",
@@ -258,7 +250,7 @@
       "repo": "Shtenco/synergy_ai_trade_terminal",
       "domain": "TRADING_MARKET_INTELLIGENCE",
       "role": "Терминал и управляющий интерфейс для AI/algorithmic trading workloads.",
-      "maturity_status": "EXTERNAL_RUNTIME_PENDING",
+      "maturity_status": "SECURITY_BLOCKED",
       "reason": "terminal/control runtime requires isolated non-executing contract first",
       "promotion_target": "resolve blocker → isolate typed capability → consumer → tests → pinned evidence"
     },
@@ -277,6 +269,38 @@
       "maturity_status": "EXTERNAL_RUNTIME_PENDING",
       "reason": "large legacy/experimental trading surface requires capability extraction before federation",
       "promotion_target": "resolve blocker → isolate typed capability → consumer → tests → pinned evidence"
+    },
+    {
+      "repo": "Shtenco/shtenco_multi_threaded_trading_robot_with_machine_learning_python",
+      "domain": "TRADING_MARKET_INTELLIGENCE",
+      "role": "Многопоточный ML-прототип торгового робота на Python.",
+      "maturity_status": "EXTERNAL_RUNTIME_PENDING",
+      "reason": "trading runtime must be isolated from broker/runtime dependencies",
+      "promotion_target": "resolve blocker → isolate typed capability → consumer → tests → pinned evidence"
+    },
+    {
+      "repo": "Shtenco/synergy_hierarchical_cognitive_memory_architecture",
+      "domain": "AI_MEMORY",
+      "role": "Implemented provider-independent hierarchical cognitive memory runtime candidate; no cross-repository runtime contract is registered. API and repository-ingestion isolation controls remain security blockers.",
+      "maturity_status": "SECURITY_BLOCKED",
+      "reason": "P1 API authentication/authorization, ingestion path containment and cross-repository provenance isolation remain unresolved",
+      "promotion_target": "resolve API and ingestion security controls → exact-head adversarial tests → pinned evidence → only then consider federation promotion"
+    },
+    {
+      "repo": "Shtenco/synergy_long_term_harness",
+      "domain": "INTELLIGENCE_AGENTS",
+      "role": "README-only research harness on main; implementation exists only in non-main branches and is not a current runtime component.",
+      "maturity_status": "DOCUMENTATION_ONLY",
+      "reason": "main contains README only; source implementation and tests are not present on the default branch",
+      "promotion_target": "promote reviewed source and tests to main, then establish a versioned interface contract and exact-SHA CI"
+    },
+    {
+      "repo": "Shtenco/synergy_turbo_linux",
+      "domain": "INFRA_NETWORK_SECURITY",
+      "role": "Хостовый/OS-слой SYNERGY: системная изоляция, сервисы, устройство узла и экспериментальный runtime.",
+      "maturity_status": "SECURITY_BLOCKED",
+      "reason": "committed unencrypted SSH private-key artifact remains on main; external rotation/revocation and history remediation unverified",
+      "promotion_target": "rotate/revoke credential → audit access → remediate history → pass runtime/security gates"
     }
   ]
 }

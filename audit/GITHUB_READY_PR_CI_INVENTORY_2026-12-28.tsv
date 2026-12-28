@@ -1,0 +1,129 @@
+repository	number	head_sha	run_count	success	failure	waiting	none	run_ids
+Shtenco/print_money_synergychain	2	2f9325814e4bb9e9b4b2e5c8d1bc9a7049d3d729	0	0	0	0	true	
+Shtenco/sinergy_super_app	2	63d65b7d00016fe1b6dd8159b3adc5647a6aee86	0	0	0	0	true	
+Shtenco/synegy_ai_compress	6	ff4db0f97bacf32ccffce80bb9f81ba90072c741	6	0	6	0	false	30718748858,30718748882,30718748859,30718748880,30718748874,30718748866
+Shtenco/synegy_ai_compress	9	2ea86788a29429f21de25eb381c83b9f86ebaa45	3	0	3	0	false	32188926998,32188926991,32188927231
+Shtenco/synegy_ai_compress	10	b57b1607b5da01cae0f20209036ff9ccebc919ff	4	4	0	0	false	34036858666,34036858580,34036858517,34036858515
+Shtenco/synegy_ai_compress	12	20279459ca65844261b470e1bb2456c29810c359	1	0	1	0	false	36476238350
+Shtenco/synegy_ai_compress	13	5f3dfe494d1ab137e1cd781a803777290240fcbd	1	0	1	0	false	36479295740
+Shtenco/synegy_ai_compress	14	410c6b43910b424c8b9431649e19d62c2725c8ea	1	0	1	0	false	36489916058
+Shtenco/synergistic_economics	3	65fe7b5458c3c2fc9739554b65fa16c647e8a695	1	1	0	0	false	43828582806
+Shtenco/synergy_2chain_qe	1	3062b0a847bf3dbc27fb9e37ba80b69e6901565e	1	0	1	0	false	35590967723
+Shtenco/synergy_agi_autopilot	4	e092b9176c38d23425c2da823268cd0761885f33	1	1	0	0	false	34026769700
+Shtenco/synergy_agi_autopilot	5	f7c3bfccfdd3d0318f21b0284e072a082459e071	2	0	2	0	false	34776092815,34776092823
+Shtenco/synergy_agi_nexus	16	fd4cddf7b70d4528de9307ab4190b32a38de8134	1	0	1	0	false	32663242795
+Shtenco/synergy_agi_nexus	18	103e0869f8fdd53669e7723320e835030ec36f38	1	1	0	0	false	34026838227
+Shtenco/synergy_agi_nexus	20	181c30f6c2a718738bb3691a38d23fc7f6c989c3	8	0	8	0	false	34776100465,34776100468,34776100497,34776100397,34776100398,34776100433,34776100406,34776100405
+Shtenco/synergy_agi_olga	19	dad4af4cc8def2d99571f7b28282694931c49186	4	0	4	0	false	30718727381,30718727339,30718715971,30718715984
+Shtenco/synergy_agi_olga	22	caf6a24526d3a52ef2eb25ac0c47e2b4f396c826	0	0	0	0	true	
+Shtenco/synergy_agi_olga	25	08bbead85db62c8409e16d48dfc731b1efa99de9	5	0	5	0	false	32169075631,32169075601,32169075512,32169075346,32169075501
+Shtenco/synergy_agi_olga	26	a12a739656328d9cb45e759ae77c2917c02898ed	4	0	4	0	false	32181994078,32181994139,32181994097,32181994059
+Shtenco/synergy_agi_olga	27	b732daa60f5e1079ba849dc8e1072a35f52f84ed	3	0	3	0	false	32191975098,32191975067,32191975033
+Shtenco/synergy_agi_olga	29	ca400839d99904d224e582db130a194d0dff76a6	5	0	5	0	false	37395789823,37395789775,37395791246,37395789744,37395789597
+Shtenco/synergy_ai_blockchain	19	bb4aa108d4ceb69a7d7b33f2db1d0facfbec23b5	1	1	0	0	false	34029368673
+Shtenco/synergy_ai_coder	3	93653d59882a27cc2253a97da0f089b4c432cc67	0	0	0	0	true	
+Shtenco/synergy_ai_company	1	2b0c3561fe4980f7cc02c25a9b19564af3e971bc	1	0	1	0	false	34776104538
+Shtenco/synergy_ai_financial_system	7	dada5e2e339b91aeb1b77ad78d51318e4f747855	13	11	2	0	false	30676813622,30676813579,30676813585,30676813597,30676813571,30676813599,30676813593,30676813594,30676813615,30676813590,30676813580,30676813566,30676813608
+Shtenco/synergy_ai_financial_system	21	47b4b8779472797566af7a84b59837ef33efbe22	0	0	0	0	true	
+Shtenco/synergy_ai_financial_system	22	c8d3cba5ff87c8051654c6189e8a1025ce575e78	3	0	3	0	false	43754654439,43754654424,43754654484
+Shtenco/synergy_ai_language	17	2c0ab2b78796b38cf99d99d4b7a2d12f89facba5	1	1	0	0	false	31266370717
+Shtenco/synergy_ai_language	25	c97b38909ccb8d1f569b8ca691341ca619933d2b	2	1	1	0	false	32318005140,32318005139
+Shtenco/synergy_ai_language	26	a430003f0dc36eed284e40967111d5016bfcecef	2	1	1	0	false	32371245175,32371245251
+Shtenco/synergy_ai_language	27	6e1c3a7ddd8b3fb489eea53c0f94b984e3be303b	2	1	1	0	false	32374454393,32374454385
+Shtenco/synergy_ai_language	28	d8eb86265d6baa88617475da99471e21d2483b62	2	1	1	0	false	32397377380,32397377275
+Shtenco/synergy_ai_language	29	9173c4189ae14cc32cc47dc1644f5775e3ff114d	2	1	1	0	false	32419938066,32419938053
+Shtenco/synergy_ai_language	30	43b03a569608117183664ffee6a40aab387a819a	2	1	1	0	false	32599985240,32599985290
+Shtenco/synergy_ai_language	31	f06ca3b44de6442541daad4622cd56d27aedee23	2	1	1	0	false	32656548807,32656548797
+Shtenco/synergy_ai_language	32	c5b5313268ed7d95fdecf5730a7d9c71e2ff62b9	2	1	1	0	false	32660182479,32660182361
+Shtenco/synergy_ai_language	33	2283602887c835656603f3b79f77cb5733b8b8e2	1	0	1	0	false	44673060000
+Shtenco/synergy_app	2	97ade3df5a4922db2b77eb678726ff265edd2cb2	1	1	0	0	false	34024279427
+Shtenco/synergy_apps	1	60c634b01a6a5777f3712c15683ba90c0c4f17e5	0	0	0	0	true	
+Shtenco/synergy_binary_quantum_theory	25	651dd9003cb15b8fd57d4b7c31f7c3a70d9bb49b	2	1	0	0	false	31829341306,31829341320
+Shtenco/synergy_binary_quantum_theory	29	c2a3ee8e30ab449ef23b0cd60fac3db1a0285631	7	4	2	0	false	32050432618,32050289920,32050289663,32050289366,32050289362,32050289131,32050289459
+Shtenco/synergy_binary_quantum_theory	36	9e660e61d55d316d09508f900adce0807936b34c	2	1	1	0	false	32169645997,32169646129
+Shtenco/synergy_binary_quantum_theory	37	cfe01691b8541b3963fe220cea254fef5cae4a32	2	1	1	0	false	32170296623,32170296604
+Shtenco/synergy_binary_quantum_theory	38	39585d2b152790579e6e8b9a608939c9e3acc8dc	2	1	1	0	false	32171115719,32171115687
+Shtenco/synergy_binary_quantum_theory	39	52ec9e5161024119f276f79c96162012f796ba8d	2	1	1	0	false	32171844912,32171844961
+Shtenco/synergy_binary_quantum_theory	40	6dad7a4fb05ed8b80540fa610c884d05e1af5563	1	0	1	0	false	33098228994
+Shtenco/synergy_binary_quantum_theory	41	d52496c73c76b8fec0e7b4021ef9a852503bc690	0	0	0	0	true	
+Shtenco/synergy_binary_quantum_theory	42	ae748aa16c3569d0fe16351150ee33de6bb63ab4	0	0	0	0	true	
+Shtenco/synergy_binary_quantum_theory	43	494fd514d2d46ee89b487e9b3d506579a9539831	0	0	0	0	true	
+Shtenco/synergy_binary_quantum_theory	44	1a580b434391da0c884d640930ed1b67971c4613	0	0	0	0	true	
+Shtenco/synergy_binary_quantum_theory	45	69d30ce243b79e89151a48888d02342f8897f0b9	0	0	0	0	true	
+Shtenco/synergy_binary_quantum_theory	46	83f45dfc19cdef884e5290f111bf46dc0e10d1e7	0	0	0	0	true	
+Shtenco/synergy_binary_quantum_theory	47	fbdf2ef66d3f28be9ee9c03c0cd479af4459e5c3	0	0	0	0	true	
+Shtenco/synergy_binary_quantum_theory	48	4c5053a002d4acd380a5911413cc4a76697fa87c	0	0	0	0	true	
+Shtenco/synergy_binary_quantum_theory	49	115d308433254b3b32440e3497df259533930b9d	0	0	0	0	true	
+Shtenco/synergy_binary_quantum_theory	56	306eaccf4f6416438271eb69eeb72ff2ea6959ae	3	2	0	0	false	33998852242,33998852219,33998852208
+Shtenco/synergy_binary_quantum_theory	57	7f01e41120f001b51a933d4d6aae27010e908e05	1	1	0	0	false	33999045606
+Shtenco/synergy_binary_quantum_theory	58	e3118e1a710b83d23622af57d9c41ed66d7da2c4	3	3	0	0	false	34542820459,34542820360,34542820317
+Shtenco/synergy_binary_quantum_theory	59	101be6105e1bee9c3e6d662b451d72af2350e827	1	1	0	0	false	34024652621
+Shtenco/synergy_blochain_budget	7	6896c3783f181c203f865ae01f81b527017f5ebc	1	1	0	0	false	34026954751
+Shtenco/synergy_chain	1	6d8bbd12f42ebb13c242a5a95004b11fb28b877c	1	0	1	0	false	30615506014
+Shtenco/synergy_chain	6	c9fb95c45c0b7613efeadccbafd3423c76596913	1	0	1	0	false	32182333944
+Shtenco/synergy_chain	8	2a36fa41e79d16bfeb54ff58d20352b1eca2603e	3	0	3	0	false	32192374198,32192374168,32192374153
+Shtenco/synergy_chain	15	d3e07fd0767906e1ed319e654b6c1e12f5314cc0	2	0	2	0	false	32834375250,32834375264
+Shtenco/synergy_chain	16	653c2bbe6e21fb4e0a6c55728b468fa63ba4c8b2	2	0	2	0	false	32836328247,32836328218
+Shtenco/synergy_chain	17	b2beb1b8508bdf9a1f2d38b1a8340c452762768a	2	0	2	0	false	32838166390,32838166463
+Shtenco/synergy_chain	18	a4cf86c8d5e154dad6a6804958f91aa3d5b84d25	1	0	1	0	false	32843407485
+Shtenco/synergy_chain	19	478ed828cfd245691d6c9b0cb9c9d0df2480b6e9	2	0	2	0	false	32881705967,32881705920
+Shtenco/synergy_chain	21	773259c2e05b705e33f9afc35ad0591e03d40e49	1	0	1	0	false	34024287114
+Shtenco/synergy_cold_nuclear	1	1930fb92eee01294d1ded8ceac66086fd59a93aa	0	0	0	0	true	
+Shtenco/synergy_eurasian	2	aad134a33e329320a0142ac268f63a4088d30732	1	1	0	0	false	34137480583
+Shtenco/synergy_eurasian	9	9c8e4cb503d33e82cc4bb9add729514db1a42587	2	2	0	0	false	42149696277,42149696256
+Shtenco/synergy_eurasian	10	9c0aed72857493bac0a99ba6247ed726c554870e	2	2	0	0	false	42182157569,42182157454
+Shtenco/synergy_eurasian	13	ae76b20a6196d547ffdd64a72cb65a2c047fc3a5	0	0	0	0	true	
+Shtenco/synergy_eurasian	16	f5f5ffe877820d2ba697f8eaeb026ab6890ef0f1	2	2	0	0	false	43742859542,43742859514
+Shtenco/synergy_financial_os	34	a3ad5d7ba0430d66e19d33f1123e9e0fd4ac49ca	0	0	0	0	true	
+Shtenco/synergy_financial_os	35	85dec68e04a3adf7aa65cfb4a8ee3a14dfc347bb	1	0	1	0	false	33433178503
+Shtenco/synergy_financial_os	36	f9f028bb06b3f23e7d7a57d80a9ca24237daf22e	2	0	2	0	false	33440601382,33440601394
+Shtenco/synergy_financial_os	43	366aefcfec4f9d073939fb192ded4e2a310c972d	0	0	0	0	true	
+Shtenco/synergy_gguf_compress	1	c78bc852fefc5f04eb80cc4d8e567b2f4e812a99	1	0	1	0	false	34782604507
+Shtenco/synergy_gguf_compress	2	0ae62a5079c8349069ffffd2bb3105727d71dd6b	2	0	2	0	false	34785281451,34785281507
+Shtenco/synergy_gguf_compress	3	8aa76d263a4a3e4841afe38c7b08fb8350e6528b	2	0	2	0	false	34788789477,34788789478
+Shtenco/synergy_gguf_compress	4	a05ad79c30279ccbdb47d0c590825370d3a954a1	2	0	2	0	false	35397189833,35397189822
+Shtenco/synergy_gguf_compress	5	a0d291303da921eb6a55ff5a113b202668b74b26	2	0	2	0	false	35398223425,35398223426
+Shtenco/synergy_gguf_compress	6	3c3ec7469ffa09010d1edb09f2fcbcb6006951c6	2	0	2	0	false	35486611859,35486611860
+Shtenco/synergy_gguf_compress	7	8c92ebde71126ad9bbbf3730b45b6269e74825ad	2	0	2	0	false	35515023678,35515023680
+Shtenco/synergy_gllm_nexus	23	4f65ee769eadf8f55021554cae85f49391a82b0f	6	2	4	0	false	37082969898,37082969868,37082969861,37082969857,37082969876,37082969859
+Shtenco/synergy_graph_print_money	1	b9d0c604f318316fdd9840eeb1ef810320b0c561	1	1	0	0	false	34543367038
+Shtenco/synergy_graph_print_money	2	537c30d7cc87de50edee8eba5dd916ad6a6ac31b	1	0	1	0	false	34787424478
+Shtenco/synergy_graph_print_money	3	e6f533d792217a49195a8bc380e3330fcdacb9d5	1	0	1	0	false	34810543116
+Shtenco/synergy_lead_search_engline	2	5a20c4a0675e047134f7ee6a1c31996bb2d325c3	1	0	1	0	false	43503004892
+Shtenco/synergy_maps	12	d62aa45e5c3519f21fb2e444add527e35544f716	1	0	1	0	false	45873007328
+Shtenco/synergy_matrix_sota	2	ce442be4549200ffc97e82bb34d24f42b603d7ff	0	0	0	0	true	
+Shtenco/synergy_meta_os	28	a24fc175aa00b38159b409e553321fdfa6ee7840	1	0	1	0	false	43686826124
+Shtenco/synergy_metachain	4	e7262641885f0e50046468ae40bf74cfbc0d010d	1	1	0	0	false	34026926552
+Shtenco/synergy_metaverse	10	7405e5e7e5f91ec1a0d02f188f24f7c9ddb5c4da	1	0	1	0	false	45809963451
+Shtenco/synergy_midas_ai	15	105c3be4b1815ed2d3a24a35cf64581d8ee1f1af	1	1	0	0	false	34026871586
+Shtenco/synergy_midas_ai_trading_system	14	898ff272ef87e9300ed8d93dc165a21afb6c3def	2	0	2	0	false	30866326545,30866326451
+Shtenco/synergy_midas_ai_trading_system	15	550a57e64606e89f294daf3d0fc71a46b92e3732	1	0	1	0	false	34024763889
+Shtenco/synergy_motherboard_xpu_xml	2	173174797caf73527c1733c0be5d162c423dd91d	1	0	1	0	false	33401129507
+Shtenco/synergy_motherboard_xpu_xml	3	ed00d6948bbc75cf60a8eb1157b62733d0aaee6b	1	1	0	0	false	34024624279
+Shtenco/synergy_net	18	e00c26a1a281f23a3f9d7622c43810b946e092a9	1	1	0	0	false	34028799821
+Shtenco/synergy_net	19	780b9a9bbb5ec0b3f1bf571f946e27907fd3da98	0	0	0	0	true	
+Shtenco/synergy_nexus_science_agent	6	82545d735a6cb90de890fda164f1868ef1d435a6	1	1	0	0	false	34026804699
+Shtenco/synergy_pay_system	1	249008bcda05b557bf5c69c0bc2481ca01853e6c	1	1	0	0	false	30576860946
+Shtenco/synergy_pay_system	7	26edb13f8e1cb87dc7e03ec84ea4ee28172f4f49	2	0	2	0	false	32181394136,32181394401
+Shtenco/synergy_pay_system	8	9ba9990a9f3127f1a7c7bc8aa7bdb84df7e8ad8b	2	0	2	0	false	32192289219,32192289306
+Shtenco/synergy_pay_system	20	297a91fa58351e7535a6ecb279d8ec25af84aa3d	2	0	2	0	false	44674769350,44674769343
+Shtenco/synergy_pay_system	26	c1f7fd80888b0acf3055d537d0edfec13843245a	2	0	2	0	false	50909453564,50909453630
+Shtenco/synergy_post_quantum_radio	1	2938d6aa1e939b198fb4e98bb32b3cbfc958f6e4	1	0	1	0	false	36346888017
+Shtenco/synergy_qr_compress	1	856a9a4d3b9176aa0f8d7a8a24d51a7012430386	2	1	1	0	false	34036914317,34036914307
+Shtenco/synergy_shttps	1	7f3072d5a86b95fa4bb1da52fbad7395fee4e88f	1	0	1	0	false	34775824841
+Shtenco/synergy_shttps	2	f3eda6bb7cdfd5478f9594dad4ee5dd91381e9b8	1	0	1	0	false	36106691810
+Shtenco/synergy_system	46	8d6ff2903da1158eb3c0fbae926f6b1ba8f6eeeb	1	1	0	0	false	34024853507
+Shtenco/synergy_system	47	b4458c882f12534d9b46ef04103dd1dd062bbc80	1	1	0	0	false	34027306933
+Shtenco/synergy_system	48	8409899f2c88b20fc6b4a0c88fbc3e0689177498	2	2	0	0	false	34029029582,34029029416
+Shtenco/synergy_system	49	7af62f97df620be2e2d3d6c8450080863fbb7d37	1	0	1	0	false	35351822855
+Shtenco/synergy_turbo_linux	10	7cb991e8c8e8022cd07022b7bb53befcd786e63f	0	0	0	0	true	
+Shtenco/synergy_turbo_linux	11	6fd88ac481fbad1d766cbe9a49d7edea9617732d	4	0	4	0	false	52304744288,52304744286,52304743392,52304743475
+Shtenco/synergy_turbo_linux	14	26300f6002de371fa6d5a5207f3a90c7af805a63	0	0	0	0	true	
+Shtenco/synergy_usds	7	726225926ac343fe0f3560c41cdc4792044a3db0	0	0	0	0	true	
+Shtenco/synergy_usds	8	9f459f7440904a6faeabf6ec007d9695ee06d504	0	0	0	0	true	
+Shtenco/synergychain.github.io	6	5d7c406559d24091841cdeadb179fdde47fd64b0	0	0	0	0	true	
+Shtenco/synergychain.github.io	8	0ef3357afad5e77c3ed89de7d26b87cff240fed7	2	2	0	0	false	30762535265,30762535247
+Shtenco/synergychain.github.io	13	37e19f449233a193632f7cdd45328fddcb83a59a	1	1	0	0	false	30866456616
+Shtenco/synergychain.github.io	14	1e53ca735bf7bdd03f1a6d89d309234c668e64a0	1	1	0	0	false	30902314075
+Shtenco/synergychain.github.io	15	72acf14938b0e1ce718102d6eafe3ff9e9a03a17	2	1	1	0	false	31012118329,31012118110
+
