@@ -698,7 +698,7 @@
       "repo": "Shtenco/synergy_hierarchical_cognitive_memory_architecture",
       "finding": "production API and repository-ingestion isolation controls incomplete",
       "observed_path": "synergy_memory/api.py; synergy_memory/ingest.py; synergy_memory/store.py",
-      "source_ref": "feat/hierarchical-cognitive-memory-v1",
+      "source_ref": "fix/ingest-symlink-and-source-identity-2026-11-24",
       "pr_number": 1,
       "status": "UNRESOLVED",
       "deployment_blocked": true,
@@ -752,35 +752,81 @@
         "independent_review": "PENDING",
         "deployment_blocked": true
       },
-      "current_pr_head": "88d646b810236fc92676b8836f13bfc3cebfa32e",
-      "audit_note_2026_12_06": "PR #7 now carries path-containment, source namespace isolation, and per-namespace API authorization at exact head 88d646b810236fc92676b8836f13bfc3cebfa32e. Exact-head CI and retry failed without steps/logs; independent review is pending. The default branch remains blocked."
+      "current_pr_head": "7cfe2d484962d8cd249299ef9c86f12b94092223",
+      "audit_note_2026_12_06": "PR #7 now carries path-containment, source namespace isolation, and per-namespace API authorization at exact head 88d646b810236fc92676b8836f13bfc3cebfa32e. Exact-head CI and retry failed without steps/logs; independent review is pending. The default branch remains blocked.",
+      "current_recheck_2026_12_28": {
+        "checked_at": "2026-12-28",
+        "exact_head": "7cfe2d484962d8cd249299ef9c86f12b94092223",
+        "pr": 7,
+        "pr_state": "OPEN_DRAFT_UNMERGED",
+        "fix": "Symbol MemoryRecord.source_uri now uses canonical namespace-qualified repo:// URI, matching source-file records; added regression coverage for identical relative file paths across two namespaces.",
+        "local_verification": {
+          "full_suite": "71 passed, 1 skipped",
+          "focused": "20 passed, 1 skipped",
+          "compileall": "PASS",
+          "git_diff_check": "PASS",
+          "skip_reason": "Windows environment does not support symlink test"
+        },
+        "ci": {
+          "run_id": 52308698763,
+          "conclusion": "failure",
+          "job_id": 161773501317,
+          "steps": "unavailable",
+          "logs": "404 BlobNotFound"
+        },
+        "independent_review": "PENDING",
+        "deployment_blocked": true,
+        "federation_promotion_blocked": true
+      },
+      "audit_note_2026_12_28": "PR #7 head 7cfe2d484962d8cd249299ef9c86f12b94092223 includes namespace-qualified source URIs for symbol records and a cross-namespace same-path regression test. Local full suite passed (71, one symlink-related skip); exact-head CI failed with steps/logs unavailable. Independent review is pending; deployment and federation promotion remain blocked."
     }
   ],
   "owner_attestation_policy": "Owner's explicit confirmation that legacy accounts/keys are inactive and revoked is recorded as an owner attestation. It is not represented as independent verification. Repository-side cleanup commits are recorded separately. Deployment blocks remain until the previously required independent review; no request for the owner to re-prove their own assertion is implied.",
   "history_rewrite_audit": {
-    "status": "LOCAL_DIAGNOSTIC_PREPARATION_NOT_PUBLISH_READY",
+    "status": "PUBLISHED_BRANCH_REFS_GITHUB_SUPPORT_CACHE_CLEANUP_PENDING",
     "repositories": [
       "Shtenco/synergy_usds",
       "Shtenco/synergy_cashero",
       "Shtenco/synergy_turbo_linux",
       "Shtenco/synergy_ai_trade_terminal"
     ],
-    "verified": "On 2026-12-06, exact source ref SHA inventories were captured for four repositories; isolated local rewrites preserved all 92 ref names, changed all 92 tips, removed requested target paths, and passed git fsck.",
+    "verified": "2026-12-28 isolated full mirrors rewrote 170, 78, 308, and 44 commits respectively; ref names preserved; target paths/known historical literals removed; git fsck PASS; all 33 branch heads published with per-ref exact-SHA leases and verified against remote.",
     "not_verified": [
       "Provider-side credential rotation/revocation",
-      "Idempotent and behavior-preserving redaction of all rewritten blobs",
-      "GitHub refs/pull/* and cached objects",
+      "GitHub cached old PR/commit views and support-managed refs",
       "forks and old clones",
-      "successful independent security review"
+      "independent security review"
     ],
-    "reason": "Local redaction callback validation found over-redaction/idempotence concerns in Cashero. No rewritten history was pushed. Do not publish until callbacks are corrected, full verification passes, provider-side rotation is independently evidenced, and GitHub Support cleanup is planned.",
-    "next_required_execution": "Run git-filter-repo in a controlled local or dedicated CI workspace; preserve all refs and merge topology; force-push each branch with explicit --force-with-lease SHA checks; coordinate PR refs/close or recreate affected PRs; then verify all advertised refs and reachable objects.",
+    "reason": "GitHub Support cache cleanup, external revocation evidence, and independent reviews remain pending. Deployment/federation gates remain active.",
+    "next_required_execution": "Submit prepared GitHub Support cache cleanup requests; obtain independent security review and exact-head CI evidence; verify external credential revocation with authorized provider evidence.",
     "deployment_blocks_preserved": true,
     "federation_promotion_blocks_preserved": true,
-    "branch_refs_checked": 29,
-    "expected_head_shas_recorded": true,
-    "source_snapshot": "G:\\SYNERGY_HYPERGRAPH\\data\\audit_runs\\2026-12-06_security_remediation\\fresh_source_ref_sha_snapshot.json",
-    "local_rewrite_report": "G:\\SYNERGY_HYPERGRAPH\\data\\audit_runs\\2026-12-06_security_remediation\\security_history_rewrite_review_2026-12-06.json"
+    "repositories_summary": {
+      "Shtenco/synergy_usds": {
+        "commits_rewritten": 170,
+        "first_changed_commit": "75420e3d921387491bde6e3ab143b7b13d6a25bb",
+        "changed_pr_head_refs": 10,
+        "branch_heads_pushed": 11
+      },
+      "Shtenco/synergy_cashero": {
+        "commits_rewritten": 78,
+        "first_changed_commit": "e10d64915a92605925cf09a5e7714a2b1c9b61d1",
+        "changed_pr_head_refs": 10,
+        "branch_heads_pushed": 5
+      },
+      "Shtenco/synergy_turbo_linux": {
+        "commits_rewritten": 308,
+        "first_changed_commit": "8a4beb4e7afe154a62c2e7756dd1debc49bc303d",
+        "changed_pr_head_refs": 19,
+        "branch_heads_pushed": 13
+      },
+      "Shtenco/synergy_ai_trade_terminal": {
+        "commits_rewritten": 44,
+        "first_changed_commit": "a413199f527e6e7bc55136621c0147b13b56bde6",
+        "changed_pr_head_refs": 6,
+        "branch_heads_pushed": 4
+      }
+    }
   },
   "audit_updates": [
     {
@@ -819,6 +865,14 @@
       ],
       "finding": "Latest published-history evidence was added; exact-head CI for this registry commit passed all four workflows. Target security PRs remain drafts; USDS exact-head CI failed with unavailable logs, Cashero hygiene passed, and Turbo/AI exact-head runs were not found. Deployment gates remain true.",
       "evidence": "latest_recheck_2026_12_28"
+    },
+    {
+      "date": "2026-12-28",
+      "scope": [
+        "Shtenco/synergy_hierarchical_cognitive_memory_architecture"
+      ],
+      "finding": "Fixed namespace provenance on ingested symbol records; pushed commit 7cfe2d484962d8cd249299ef9c86f12b94092223 to existing draft PR #7. Local suite passed 71 tests with one symlink-capability skip. Exact-head CI failed with unavailable steps/logs; review and deployment gates remain pending.",
+      "evidence": "current_recheck_2026_12_28"
     }
   ]
 }
