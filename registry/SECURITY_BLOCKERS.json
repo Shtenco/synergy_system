@@ -75,7 +75,7 @@
         }
       },
       "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
-      "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
+      "history_rewrite_limitation": "Current branch-tip cleanup and a path-specific local mirror history preflight were performed where applicable. No full blob-content scan, git-filter-repo rewrite, force-push, or provider-managed refs/pull/*/fork cleanup was performed. These items and external credential revocation remain unverified.",
       "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
       "current_recheck_2026_12_06": {
         "exact_head": "3b9896da783b7ba9fc6c75a084acbe4292fa672d",
@@ -220,7 +220,7 @@
         }
       },
       "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
-      "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
+      "history_rewrite_limitation": "Current branch-tip cleanup and a path-specific local mirror history preflight were performed where applicable. No full blob-content scan, git-filter-repo rewrite, force-push, or provider-managed refs/pull/*/fork cleanup was performed. These items and external credential revocation remain unverified.",
       "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
       "current_recheck_2026_12_06": {
         "exact_head": "37efc706410125abc68fac04f225b86a52ccd041",
@@ -374,7 +374,7 @@
         }
       },
       "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
-      "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
+      "history_rewrite_limitation": "Current branch-tip cleanup and a path-specific local mirror history preflight were performed where applicable. No full blob-content scan, git-filter-repo rewrite, force-push, or provider-managed refs/pull/*/fork cleanup was performed. These items and external credential revocation remain unverified.",
       "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
       "current_recheck_2026_12_06": {
         "exact_head": "192927b8b030d0b0a0aa9e6a148580331f02e323",
@@ -494,7 +494,7 @@
         }
       },
       "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
-      "history_rewrite_limitation": "Available GitHub connector supports ref updates and object creation but does not provide a local Git clone/filter-repo or mirror push workflow. No rewritten commits or refs were created.",
+      "history_rewrite_limitation": "Current branch-tip cleanup and a path-specific local mirror history preflight were performed where applicable. No full blob-content scan, git-filter-repo rewrite, force-push, or provider-managed refs/pull/*/fork cleanup was performed. These items and external credential revocation remain unverified.",
       "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
       "current_recheck_2026_12_06": {
         "exact_heads": [
