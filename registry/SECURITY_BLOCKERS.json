@@ -395,6 +395,34 @@
           "fsck": "PASS",
           "callback": "not independently revalidated after Cashero stopped the callback-validation pass"
         }
+      },
+      "current_tip_recheck_2026_12_28": {
+        "checked_at": "2026-12-28",
+        "branch_count": 13,
+        "path": "Linux Ubuntu.ppk",
+        "branches_with_path": [],
+        "all_branch_tips_absent": true,
+        "history_path_touch_commits": 12,
+        "history_rewrite_status": "NOT_PERFORMED",
+        "branch_head_shas": {
+          "codex/metaos-production-foundation": "1fdf0535eb512bff5e3d4cf70ef326c4a0870eb8",
+          "codex/v24-9cell-desktop": "69bc8791b5c1029bde409fd05479dead56b26667",
+          "docs/visual-dossier-batch02": "5bba5d82ab78c778bc93418144060fe4380b215c",
+          "federation-v3-domain-expansion": "c1d2e11272ff4a1a396dc819e9875bd952475e30",
+          "main": "c5ee1119369cd90c9ff23b346a405ac3e8bc6cad",
+          "meta-os-v38-metaram-metafs-ip": "df4bfb775508646a70a435b140eec7afb442a334",
+          "meta-os-v38-wave2-pager-metafs-v3": "90b38304893083c1a65f905cb8b7d5b5e7214e0b",
+          "security/remove-committed-ssh-private-key-20260904": "006cd6b48dbf4be8b6f2003f66240dc662e67126",
+          "security/v32-key-removal-and-service-cell-audit": "192927b8b030d0b0a0aa9e6a148580331f02e323",
+          "stage1f-runtime": "c79859111e67d401e1e7a39e58c6aac0d4116ce4",
+          "turbo-core-x64-benchmark-v1": "c2e5649b20b187a2abb56cd7690fee5d1574ea6e",
+          "turbo-v30-unified-hhdm-metastorage-rc": "b9680a64de83fc3397bd16f7e08e1bf77c4ed7e6",
+          "turbo-v37-runtime-qualification": "48c355df47513f6a2750a4062f0dcdc249fe7070"
+        },
+        "external_rotation_verified": false,
+        "independent_verification": "PENDING",
+        "deployment_blocked": true,
+        "federation_promotion_blocked": true
       }
     },
     {
@@ -498,6 +526,53 @@
           "fsck": "PASS",
           "callback": "not independently revalidated after Cashero stopped the callback-validation pass"
         }
+      },
+      "current_tip_recheck_2026_12_28": {
+        "checked_at": "2026-12-28",
+        "branch_count": 4,
+        "source_file": "cassandra_v6_FIXED.py",
+        "source_file_preserved_on_all_branch_tips": true,
+        "credential_assignments_use_environment_on_all_branch_tips": true,
+        "missing_credentials_fail_closed_on_all_branch_tips": true,
+        "hardcoded_credential_assignment_scan": {
+          "checked_fields": [
+            "USERNAME",
+            "PASSWORD",
+            "credential-like literal assignments"
+          ],
+          "literal_assignment_matches": 0,
+          "scan_scope": "Current file tip only; static heuristic, not a complete secret scanner."
+        },
+        "branch_head_shas": {
+          "docs/editorial-batch03": "e80957c3ae7dd03e6fe4db4326ff3bd1c7384110",
+          "main": "2114c60f42ca5a8c21bd02efc79d1fbbf3bf607f",
+          "security/remove-hardcoded-broker-and-llm-credentials-2026-11-25": "1c77b9156c8d772bd862b22b5a021823f9758d29",
+          "security/remove-hardcoded-broker-credentials-2026-11-25": "1ec3fd581ceb427b7c96ee2bd341f2af362b47f7"
+        },
+        "branch_tip_fix_commit": "e80957c3ae7dd03e6fe4db4326ff3bd1c7384110",
+        "existing_security_prs": [
+          {
+            "pr": 5,
+            "state": "OPEN_DRAFT_UNMERGED",
+            "head_sha": "1c77b9156c8d772bd862b22b5a021823f9758d29",
+            "ci": "failure",
+            "steps": "unavailable",
+            "logs": "404 BlobNotFound"
+          },
+          {
+            "pr": 6,
+            "state": "OPEN_DRAFT_UNMERGED",
+            "head_sha": "1ec3fd581ceb427b7c96ee2bd341f2af362b47f7",
+            "ci": "failure",
+            "steps": "unavailable",
+            "logs": "404 BlobNotFound"
+          }
+        ],
+        "history_rewrite_status": "NOT_PERFORMED",
+        "external_rotation_verified": false,
+        "independent_verification": "PENDING",
+        "deployment_blocked": true,
+        "federation_promotion_blocked": true
       }
     },
     {
@@ -596,6 +671,15 @@
         "Shtenco/synergy_cashero"
       ],
       "finding": "Named credential files removed from all current branch tips and credential-file ignore rules present on all current branch tips. Historical Git content, provider-side revocation, PR refs/forks, and independent review remain unverified; both blockers remain active.",
+      "evidence": "current_tip_recheck_2026_12_28"
+    },
+    {
+      "date": "2026-12-28",
+      "scope": [
+        "Shtenco/synergy_turbo_linux",
+        "Shtenco/synergy_ai_trade_terminal"
+      ],
+      "finding": "Turbo private-key path absent from all 13 current heads; AI Trade Terminal source file retained and current branch-tip credential configuration uses environment values with fail-closed auth checks. Historical content, provider-side credential revocation, inaccessible security-PR CI failure cause, and independent review remain unresolved.",
       "evidence": "current_tip_recheck_2026_12_28"
     }
   ]
