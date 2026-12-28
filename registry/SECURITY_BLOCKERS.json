@@ -873,6 +873,30 @@
       ],
       "finding": "Fixed namespace provenance on ingested symbol records; pushed commit 7cfe2d484962d8cd249299ef9c86f12b94092223 to existing draft PR #7. Local suite passed 71 tests with one symlink-capability skip. Exact-head CI failed with unavailable steps/logs; review and deployment gates remain pending.",
       "evidence": "current_recheck_2026_12_28"
+    },
+    {
+      "date": "2026-12-28",
+      "scope": [
+        "Shtenco (all repositories accessible to connected GitHub account)"
+      ],
+      "finding": "Current installed-repository inventory contains 121 repositories (39 public, 82 private) and 1,675 branch refs across 1,500 unique heads. All branch refs report protected=false in the branch listing. Full paginated branch-to-SHA inventory is attached; this is not a full content/CI/merge audit.",
+      "evidence": "github_inventory_audit_2026_12_28"
     }
-  ]
+  ],
+  "github_inventory_audit_2026_12_28": {
+    "checked_at": "2026-12-28",
+    "accessible_owner_repositories": 121,
+    "repositories": {
+      "public": 39,
+      "private": 82,
+      "archived": 0
+    },
+    "branch_refs": 1675,
+    "unique_branch_head_shas": 1500,
+    "protected_branch_refs": 0,
+    "completeness": "All listed repository branch endpoints fully paginated; first 100 refs were paginated to completion for large repositories.",
+    "source_artifact": "audit/GITHUB_BRANCH_HEADS_2026-12-28.tsv",
+    "local_artifact": "E:\\SYNERGY\\memory\\audit_runs\\github_branch_heads_all_2026-12-28.tsv",
+    "limitations": "This is a refs and protection-flag inventory only. It does not establish content/history security, CI health, merge safety, or exact ruleset state. Branch protection detail endpoints returned 403 for the integration, so protected=false on each branch listing is the available evidence."
+  }
 }
