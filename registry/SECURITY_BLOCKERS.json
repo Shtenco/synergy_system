@@ -100,6 +100,43 @@
           "fsck": "PASS",
           "callback": "not_used_path_removal_only"
         }
+      },
+      "current_tip_recheck_2026_12_28": {
+        "checked_at": "2026-12-28",
+        "branch_count": 11,
+        "credential_path": "base-mainnet-deployer.key",
+        "branches_with_path": [],
+        "all_branch_tips_absent": true,
+        "all_credential_paths_returned_404": true,
+        "non_404_read_errors": 0,
+        "tip_removal_commits": {
+          "docs/financial-os-federation-20260817": "4062c21f952235d3bf9903c887e56806a5ef8e44",
+          "feat/experiment-handoff-v1-20260818": "2ffc13fd5cd67e809d7979654f63bf1b8822cc3a",
+          "feature/perpetual-bridge-v6": "0f7b1592ca84957fb32d9046270d2b5058cf0824",
+          "federation-v3-domain-expansion": "f8acd0b014fbec58993c4e43b6eb8a87c7963553",
+          "research/six-level-collateral-flywheel": "4ccd0f51d098ced5ce5f41aed99b82256de4c4de",
+          "research/susd-two-circuit-v2-20261201": "0a6ec817a0cb688b6e4590e312e913a0c972b6f8"
+        },
+        "gitignore_protection_on_all_branch_tips": true,
+        "branch_head_shas": {
+          "codex/usdc-susd-syna-rebalance-v1-20261224": "713d8ca10e1fe224eebebe5635c57010e10fe52b",
+          "docs/financial-os-federation-20260817": "e8ffba4e61dcec65d0fe6f787a848a840f6ca3db",
+          "feat/experiment-handoff-v1-20260818": "5dcae2239e977524e8d596f59303d27c92de896d",
+          "feature/perpetual-bridge-v6": "bfd448851cbab877627431df421aeeb54a187dc7",
+          "federation-v3-domain-expansion": "9af1a5eefbd85d3af8a07fc1b075f5d2896502aa",
+          "main": "713d8ca10e1fe224eebebe5635c57010e10fe52b",
+          "research/chat-monetary-v14-20261205": "dfeeb09f3b9a901992402f13133e1dc0a676738d",
+          "research/six-level-collateral-flywheel": "4ccd0f51d098ced5ce5f41aed99b82256de4c4de",
+          "research/susd-two-circuit-v2-20261201": "0a6ec817a0cb688b6e4590e312e913a0c972b6f8",
+          "security/deployer-key-remediation-rebased-2026-11-25": "3b9896da783b7ba9fc6c75a084acbe4292fa672d",
+          "security/remove-committed-deployer-key": "9554fcdace121599e37ed2b70b7deae04df2a8d3"
+        },
+        "historical_path_touch_commits": 4,
+        "history_rewrite_status": "NOT_PERFORMED",
+        "external_rotation_verified": false,
+        "independent_verification": "PENDING",
+        "deployment_blocked": true,
+        "federation_promotion_blocked": true
       }
     },
     {
@@ -140,7 +177,7 @@
       "accountable_owner_github": "https://github.com/Shtenco",
       "tracking_issue_number": 11,
       "tracking_issue_url": "https://github.com/Shtenco/synergy_cashero/issues/11",
-      "current_main_sha": "459c33415632312e30464ac60cbc0a0ae8e6ac33",
+      "current_main_sha": "68090058ae652dd1ab1429c53cc71d98979ee22d",
       "current_main_relevant_paths": [],
       "audit_note_2026_12_03": "PR #10 proposes removal of four tracked wallet-secret files; its description states external key/role/allowance revocation and asset migration are not proven. Main still tracks the four paths. Secret-hygiene workflow passed on PR head, but does not establish external revocation.",
       "owner_attestation_status": "OWNER_CONFIRMED_INACTIVE_AND_REVOKED",
@@ -206,6 +243,64 @@
           "fsck": "PASS",
           "callback": "three consecutive redaction passes still reported matches; over-redaction/idempotence issue unresolved"
         }
+      },
+      "current_tip_recheck_2026_12_28": {
+        "checked_at": "2026-12-28",
+        "branch_count": 5,
+        "credential_paths": [
+          ".env",
+          "owner.env",
+          "bot1.env",
+          "bot2.env"
+        ],
+        "branches_with_any_credential_path": [],
+        "all_credential_paths_returned_404": true,
+        "non_404_read_errors": 0,
+        "tip_removal_commits": {
+          "docs/editorial-batch03": {
+            ".env": "5c3945c39580addf65f48ae1a956798c8705df51",
+            "owner.env": "ffff89748083e97ad76a2f22260baf0d88702174",
+            "bot1.env": "3dee4b7426a9c1093f8fcebe62261eea37ff1a49",
+            "bot2.env": "26520d5789c1fb561e98580a030c32b97573753e"
+          },
+          "docs/sinergy-legacy-provenance-20260817": {
+            ".env": "1082984f867c2a06ffd0cab4a7de2387c3445a40",
+            "owner.env": "da7214f6d276c7545011989ab59bfa010c635814",
+            "bot1.env": "23be9e9a41190b3d459db6420ec839623b163377",
+            "bot2.env": "f5deacc192080a1c8b66f7d359987e62e08d33ca"
+          },
+          "federation-v3-domain-expansion": {
+            ".env": "2d58f115dce21969edbc0bdf19c4feec43c4da73",
+            "owner.env": "d8c5f9a3944158f06bb26b4c97ab63b7053591bf",
+            "bot1.env": "989a7ef9cd4298589d652539971a4f44ba41fa89",
+            "bot2.env": "00f9d16ec25c00a2164ddcc565910dd034f3ea2d"
+          }
+        },
+        "gitignore_protection_on_all_branch_tips": true,
+        "gitignore_additions": {
+          "main": "68090058ae652dd1ab1429c53cc71d98979ee22d",
+          "docs/editorial-batch03": "63e13325f118d13634752088d03f4d20668de86f",
+          "docs/sinergy-legacy-provenance-20260817": "b05e3cfa9de15999ff3349685bfa39b08652cae7",
+          "federation-v3-domain-expansion": "119289462fbd181493d5f73bd1fb8a7fe5d4f27a"
+        },
+        "branch_head_shas": {
+          "docs/editorial-batch03": "63e13325f118d13634752088d03f4d20668de86f",
+          "docs/sinergy-legacy-provenance-20260817": "b05e3cfa9de15999ff3349685bfa39b08652cae7",
+          "federation-v3-domain-expansion": "119289462fbd181493d5f73bd1fb8a7fe5d4f27a",
+          "main": "68090058ae652dd1ab1429c53cc71d98979ee22d",
+          "security/remove-committed-wallet-secrets-2026-11-25": "37efc706410125abc68fac04f225b86a52ccd041"
+        },
+        "historical_path_touch_commits": {
+          ".env": 3,
+          "owner.env": 4,
+          "bot1.env": 3,
+          "bot2.env": 3
+        },
+        "history_rewrite_status": "NOT_PERFORMED",
+        "external_rotation_verified": false,
+        "independent_verification": "PENDING",
+        "deployment_blocked": true,
+        "federation_promotion_blocked": true
       }
     },
     {
@@ -492,5 +587,16 @@
     "expected_head_shas_recorded": true,
     "source_snapshot": "G:\\SYNERGY_HYPERGRAPH\\data\\audit_runs\\2026-12-06_security_remediation\\fresh_source_ref_sha_snapshot.json",
     "local_rewrite_report": "G:\\SYNERGY_HYPERGRAPH\\data\\audit_runs\\2026-12-06_security_remediation\\security_history_rewrite_review_2026-12-06.json"
-  }
+  },
+  "audit_updates": [
+    {
+      "date": "2026-12-28",
+      "scope": [
+        "Shtenco/synergy_usds",
+        "Shtenco/synergy_cashero"
+      ],
+      "finding": "Named credential files removed from all current branch tips and credential-file ignore rules present on all current branch tips. Historical Git content, provider-side revocation, PR refs/forks, and independent review remain unverified; both blockers remain active.",
+      "evidence": "current_tip_recheck_2026_12_28"
+    }
+  ]
 }
