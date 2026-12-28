@@ -34,7 +34,7 @@
       "accountable_owner_github": "https://github.com/Shtenco",
       "tracking_issue_number": 11,
       "tracking_issue_url": "https://github.com/Shtenco/synergy_usds/issues/11",
-      "current_main_sha": "713d8ca10e1fe224eebebe5635c57010e10fe52b",
+      "current_main_sha": "0f01376b9999dec86f90d621e013b1aa40ab4baf",
       "current_main_relevant_paths": [],
       "audit_note_2026_12_03": "PR #10 removes the key from its proposed tree but explicitly does not prove external revocation; PR #6 is superseded. Current main still contains the key path.",
       "owner_attestation_status": "OWNER_CONFIRMED_INACTIVE_AND_REVOKED",
@@ -74,9 +74,9 @@
           "security/remove-committed-deployer-key": "9554fcdace121599e37ed2b70b7deae04df2a8d3"
         }
       },
-      "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
+      "history_rewrite_status": "PUBLISHED_BRANCH_REFS_GITHUB_SUPPORT_CACHE_CLEANUP_PENDING",
       "history_rewrite_limitation": "Current branch-tip cleanup and a path-specific local mirror history preflight were performed where applicable. No full blob-content scan, git-filter-repo rewrite, force-push, or provider-managed refs/pull/*/fork cleanup was performed. These items and external credential revocation remain unverified.",
-      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
+      "pr_refs_audit": "Local mirror changed refs include 10 refs/pull/*/head. Open blocker PR head refs were observed at their rewritten branch heads after push. GitHub Support cache cleanup is pending; historical cached SHA/closed PR views may remain.",
       "current_recheck_2026_12_06": {
         "exact_head": "3b9896da783b7ba9fc6c75a084acbe4292fa672d",
         "pr": 10,
@@ -119,17 +119,17 @@
         },
         "gitignore_protection_on_all_branch_tips": true,
         "branch_head_shas": {
-          "codex/usdc-susd-syna-rebalance-v1-20261224": "713d8ca10e1fe224eebebe5635c57010e10fe52b",
-          "docs/financial-os-federation-20260817": "e8ffba4e61dcec65d0fe6f787a848a840f6ca3db",
-          "feat/experiment-handoff-v1-20260818": "5dcae2239e977524e8d596f59303d27c92de896d",
-          "feature/perpetual-bridge-v6": "bfd448851cbab877627431df421aeeb54a187dc7",
-          "federation-v3-domain-expansion": "9af1a5eefbd85d3af8a07fc1b075f5d2896502aa",
-          "main": "713d8ca10e1fe224eebebe5635c57010e10fe52b",
-          "research/chat-monetary-v14-20261205": "dfeeb09f3b9a901992402f13133e1dc0a676738d",
-          "research/six-level-collateral-flywheel": "4ccd0f51d098ced5ce5f41aed99b82256de4c4de",
-          "research/susd-two-circuit-v2-20261201": "0a6ec817a0cb688b6e4590e312e913a0c972b6f8",
-          "security/deployer-key-remediation-rebased-2026-11-25": "3b9896da783b7ba9fc6c75a084acbe4292fa672d",
-          "security/remove-committed-deployer-key": "9554fcdace121599e37ed2b70b7deae04df2a8d3"
+          "codex/usdc-susd-syna-rebalance-v1-20261224": "0f01376b9999dec86f90d621e013b1aa40ab4baf",
+          "docs/financial-os-federation-20260817": "f48d5c871f822e466994f6f699239efaaf0795b7",
+          "feat/experiment-handoff-v1-20260818": "88e49528f9200bbedc4a0dd06dfaf1c9c1019cd9",
+          "feature/perpetual-bridge-v6": "9f459f7440904a6faeabf6ec007d9695ee06d504",
+          "federation-v3-domain-expansion": "726225926ac343fe0f3560c41cdc4792044a3db0",
+          "main": "0f01376b9999dec86f90d621e013b1aa40ab4baf",
+          "research/chat-monetary-v14-20261205": "468738f28fe40fa48ac8d71a840195c671dde79b",
+          "research/six-level-collateral-flywheel": "cc907c09ebf996a78dc1deaca7e43422f4d91f62",
+          "research/susd-two-circuit-v2-20261201": "8bc2bd140096d21a5574011eba80d3e886108843",
+          "security/deployer-key-remediation-rebased-2026-11-25": "6e46a13026d2a41c6d7ab1c247513a09abdf9001",
+          "security/remove-committed-deployer-key": "c08ad21e28baca72bde5f3711a2977d549166e50"
         },
         "historical_path_touch_commits": 4,
         "history_rewrite_status": "NOT_PERFORMED",
@@ -137,6 +137,17 @@
         "independent_verification": "PENDING",
         "deployment_blocked": true,
         "federation_promotion_blocked": true
+      },
+      "history_rewrite_first_changed_commit": "75420e3d921387491bde6e3ab143b7b13d6a25bb",
+      "history_rewrite_commits_rewritten": 170,
+      "history_rewrite_changed_refs": 27,
+      "history_rewrite_affected_pr_head_refs": 10,
+      "history_rewrite_verification": {
+        "ref_names_preserved": true,
+        "remote_branch_heads_match_rewritten_heads": true,
+        "git_fsck": "PASS",
+        "lfs": "NOT_IN_USE",
+        "verification_scope": "All refs present in full mirror clone, including locally rewritten refs/pull; remote branch refs pushed. GitHub cached old commit/PR views not purged."
       }
     },
     {
@@ -177,7 +188,7 @@
       "accountable_owner_github": "https://github.com/Shtenco",
       "tracking_issue_number": 11,
       "tracking_issue_url": "https://github.com/Shtenco/synergy_cashero/issues/11",
-      "current_main_sha": "68090058ae652dd1ab1429c53cc71d98979ee22d",
+      "current_main_sha": "9b7f832c052c694d2f87b028a8e6484dcabb6948",
       "current_main_relevant_paths": [],
       "audit_note_2026_12_03": "PR #10 proposes removal of four tracked wallet-secret files; its description states external key/role/allowance revocation and asset migration are not proven. Main still tracks the four paths. Secret-hygiene workflow passed on PR head, but does not establish external revocation.",
       "owner_attestation_status": "OWNER_CONFIRMED_INACTIVE_AND_REVOKED",
@@ -219,9 +230,9 @@
           "security/remove-committed-wallet-secrets-2026-11-25": "37efc706410125abc68fac04f225b86a52ccd041"
         }
       },
-      "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
+      "history_rewrite_status": "PUBLISHED_BRANCH_REFS_GITHUB_SUPPORT_CACHE_CLEANUP_PENDING",
       "history_rewrite_limitation": "Current branch-tip cleanup and a path-specific local mirror history preflight were performed where applicable. No full blob-content scan, git-filter-repo rewrite, force-push, or provider-managed refs/pull/*/fork cleanup was performed. These items and external credential revocation remain unverified.",
-      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
+      "pr_refs_audit": "Local mirror changed refs include 10 refs/pull/*/head. Open blocker PR head refs were observed at their rewritten branch heads after push. GitHub Support cache cleanup is pending; historical cached SHA/closed PR views may remain.",
       "current_recheck_2026_12_06": {
         "exact_head": "37efc706410125abc68fac04f225b86a52ccd041",
         "pr": 10,
@@ -284,11 +295,11 @@
           "federation-v3-domain-expansion": "119289462fbd181493d5f73bd1fb8a7fe5d4f27a"
         },
         "branch_head_shas": {
-          "docs/editorial-batch03": "63e13325f118d13634752088d03f4d20668de86f",
-          "docs/sinergy-legacy-provenance-20260817": "b05e3cfa9de15999ff3349685bfa39b08652cae7",
-          "federation-v3-domain-expansion": "119289462fbd181493d5f73bd1fb8a7fe5d4f27a",
-          "main": "68090058ae652dd1ab1429c53cc71d98979ee22d",
-          "security/remove-committed-wallet-secrets-2026-11-25": "37efc706410125abc68fac04f225b86a52ccd041"
+          "docs/editorial-batch03": "72c671cd6d67fc58b9fab3825f770c1107102294",
+          "docs/sinergy-legacy-provenance-20260817": "682daa13a185ded059551b12cb14edec367d0c94",
+          "federation-v3-domain-expansion": "a74edb6d02111f1614b6b83d1870e25d19df2549",
+          "main": "9b7f832c052c694d2f87b028a8e6484dcabb6948",
+          "security/remove-committed-wallet-secrets-2026-11-25": "1f43a96ea124671b902dfa266c5012a741983b0a"
         },
         "historical_path_touch_commits": {
           ".env": 3,
@@ -301,6 +312,17 @@
         "independent_verification": "PENDING",
         "deployment_blocked": true,
         "federation_promotion_blocked": true
+      },
+      "history_rewrite_first_changed_commit": "e10d64915a92605925cf09a5e7714a2b1c9b61d1",
+      "history_rewrite_commits_rewritten": 78,
+      "history_rewrite_changed_refs": 17,
+      "history_rewrite_affected_pr_head_refs": 10,
+      "history_rewrite_verification": {
+        "ref_names_preserved": true,
+        "remote_branch_heads_match_rewritten_heads": true,
+        "git_fsck": "PASS",
+        "lfs": "NOT_IN_USE",
+        "verification_scope": "All refs present in full mirror clone, including locally rewritten refs/pull; remote branch refs pushed. GitHub cached old commit/PR views not purged."
       }
     },
     {
@@ -331,7 +353,7 @@
       "accountable_owner_github": "https://github.com/Shtenco",
       "tracking_issue_number": 20,
       "tracking_issue_url": "https://github.com/Shtenco/synergy_turbo_linux/issues/20",
-      "current_main_sha": "c5ee1119369cd90c9ff23b346a405ac3e8bc6cad",
+      "current_main_sha": "b92a22418bfa716ac3781ad14ad1838292d0f7e4",
       "current_main_relevant_paths": [],
       "audit_note_2026_12_03": "Linux Ubuntu.ppk is absent from current main. Incident record and superseded PR #13 explicitly do not prove host-side revocation, failed authentication with the old key, access-log review or history sanitization.",
       "owner_attestation_status": "OWNER_CONFIRMED_INACTIVE_AND_REVOKED",
@@ -373,9 +395,9 @@
           "turbo-v37-runtime-qualification": "48c355df47513f6a2750a4062f0dcdc249fe7070"
         }
       },
-      "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
+      "history_rewrite_status": "PUBLISHED_BRANCH_REFS_GITHUB_SUPPORT_CACHE_CLEANUP_PENDING",
       "history_rewrite_limitation": "Current branch-tip cleanup and a path-specific local mirror history preflight were performed where applicable. No full blob-content scan, git-filter-repo rewrite, force-push, or provider-managed refs/pull/*/fork cleanup was performed. These items and external credential revocation remain unverified.",
-      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
+      "pr_refs_audit": "Local mirror changed refs include 19 refs/pull/*/head. Open blocker PR head refs were observed at their rewritten branch heads after push. GitHub Support cache cleanup is pending; historical cached SHA/closed PR views may remain.",
       "current_recheck_2026_12_06": {
         "exact_head": "192927b8b030d0b0a0aa9e6a148580331f02e323",
         "pr": 16,
@@ -405,24 +427,35 @@
         "history_path_touch_commits": 12,
         "history_rewrite_status": "NOT_PERFORMED",
         "branch_head_shas": {
-          "codex/metaos-production-foundation": "1fdf0535eb512bff5e3d4cf70ef326c4a0870eb8",
-          "codex/v24-9cell-desktop": "69bc8791b5c1029bde409fd05479dead56b26667",
-          "docs/visual-dossier-batch02": "5bba5d82ab78c778bc93418144060fe4380b215c",
-          "federation-v3-domain-expansion": "c1d2e11272ff4a1a396dc819e9875bd952475e30",
-          "main": "c5ee1119369cd90c9ff23b346a405ac3e8bc6cad",
-          "meta-os-v38-metaram-metafs-ip": "df4bfb775508646a70a435b140eec7afb442a334",
-          "meta-os-v38-wave2-pager-metafs-v3": "90b38304893083c1a65f905cb8b7d5b5e7214e0b",
-          "security/remove-committed-ssh-private-key-20260904": "006cd6b48dbf4be8b6f2003f66240dc662e67126",
-          "security/v32-key-removal-and-service-cell-audit": "192927b8b030d0b0a0aa9e6a148580331f02e323",
-          "stage1f-runtime": "c79859111e67d401e1e7a39e58c6aac0d4116ce4",
-          "turbo-core-x64-benchmark-v1": "c2e5649b20b187a2abb56cd7690fee5d1574ea6e",
-          "turbo-v30-unified-hhdm-metastorage-rc": "b9680a64de83fc3397bd16f7e08e1bf77c4ed7e6",
-          "turbo-v37-runtime-qualification": "48c355df47513f6a2750a4062f0dcdc249fe7070"
+          "codex/metaos-production-foundation": "13407dee8ee94e32f004b3023c9fe829fc84fda5",
+          "codex/v24-9cell-desktop": "e009e771b5ad811d89d60e822cfa37e50f914765",
+          "docs/visual-dossier-batch02": "8732a33aa21f2fc44cdb88015ee229d95df620a2",
+          "federation-v3-domain-expansion": "26300f6002de371fa6d5a5207f3a90c7af805a63",
+          "main": "b92a22418bfa716ac3781ad14ad1838292d0f7e4",
+          "meta-os-v38-metaram-metafs-ip": "58ea2649937c7222ebb7ef8ca8fd1384b561979f",
+          "meta-os-v38-wave2-pager-metafs-v3": "6fd88ac481fbad1d766cbe9a49d7edea9617732d",
+          "security/remove-committed-ssh-private-key-20260904": "3739bcbedf35d81ae92398968d21c8a8fd70403b",
+          "security/v32-key-removal-and-service-cell-audit": "cb30e6256b5a7d270d251a048eb2cb03dc75ea09",
+          "stage1f-runtime": "c652288348a2ba046aaf51e1df08be8afeb79ef4",
+          "turbo-core-x64-benchmark-v1": "9938678221944c2c1793cec99766b6e06dc9f3e4",
+          "turbo-v30-unified-hhdm-metastorage-rc": "1a35341397e9d9facabb200840a3517bff0f570b",
+          "turbo-v37-runtime-qualification": "7cb991e8c8e8022cd07022b7bb53befcd786e63f"
         },
         "external_rotation_verified": false,
         "independent_verification": "PENDING",
         "deployment_blocked": true,
         "federation_promotion_blocked": true
+      },
+      "history_rewrite_first_changed_commit": "8a4beb4e7afe154a62c2e7756dd1debc49bc303d",
+      "history_rewrite_commits_rewritten": 308,
+      "history_rewrite_changed_refs": 37,
+      "history_rewrite_affected_pr_head_refs": 19,
+      "history_rewrite_verification": {
+        "ref_names_preserved": true,
+        "remote_branch_heads_match_rewritten_heads": true,
+        "git_fsck": "PASS",
+        "lfs": "NOT_IN_USE",
+        "verification_scope": "All refs present in full mirror clone, including locally rewritten refs/pull; remote branch refs pushed. GitHub cached old commit/PR views not purged."
       }
     },
     {
@@ -456,7 +489,7 @@
       "accountable_owner_github": "https://github.com/Shtenco",
       "tracking_issue_number": 7,
       "tracking_issue_url": "https://github.com/Shtenco/synergy_ai_trade_terminal/issues/7",
-      "current_main_sha": "2114c60f42ca5a8c21bd02efc79d1fbbf3bf607f",
+      "current_main_sha": "bdbae921fb855bb1a230c846aae5f13972222130",
       "current_main_relevant_paths": [],
       "audit_note_2026_12_03": "PRs #5 and #6 propose source-side credential removal/default-deny changes but remain unmerged; both state broker-side rotation/session revocation are not proven. Current main still contains the source file named by the finding.",
       "owner_attestation_status": "OWNER_CONFIRMED_INACTIVE_AND_REVOKED",
@@ -493,9 +526,9 @@
           "security/remove-hardcoded-broker-credentials-2026-11-25": "1ec3fd581ceb427b7c96ee2bd341f2af362b47f7"
         }
       },
-      "history_rewrite_status": "LOCAL_DIAGNOSTIC_NOT_PUBLISH_READY",
+      "history_rewrite_status": "PUBLISHED_BRANCH_REFS_GITHUB_SUPPORT_CACHE_CLEANUP_PENDING",
       "history_rewrite_limitation": "Current branch-tip cleanup and a path-specific local mirror history preflight were performed where applicable. No full blob-content scan, git-filter-repo rewrite, force-push, or provider-managed refs/pull/*/fork cleanup was performed. These items and external credential revocation remain unverified.",
-      "pr_refs_audit": "NOT_COMPLETED: provider-managed refs/pull/* were not enumerated or rewritten; branch-tree audit is not a full reachability audit.",
+      "pr_refs_audit": "Local mirror changed refs include 6 refs/pull/*/head. Open blocker PR head refs were observed at their rewritten branch heads after push. GitHub Support cache cleanup is pending; historical cached SHA/closed PR views may remain.",
       "current_recheck_2026_12_06": {
         "exact_heads": [
           {
@@ -544,10 +577,10 @@
           "scan_scope": "Current file tip only; static heuristic, not a complete secret scanner."
         },
         "branch_head_shas": {
-          "docs/editorial-batch03": "e80957c3ae7dd03e6fe4db4326ff3bd1c7384110",
-          "main": "2114c60f42ca5a8c21bd02efc79d1fbbf3bf607f",
-          "security/remove-hardcoded-broker-and-llm-credentials-2026-11-25": "1c77b9156c8d772bd862b22b5a021823f9758d29",
-          "security/remove-hardcoded-broker-credentials-2026-11-25": "1ec3fd581ceb427b7c96ee2bd341f2af362b47f7"
+          "docs/editorial-batch03": "5d1a3ab10ec8ba0644ec3228c6fac767e5d53fac",
+          "main": "bdbae921fb855bb1a230c846aae5f13972222130",
+          "security/remove-hardcoded-broker-and-llm-credentials-2026-11-25": "35ff9f74ff1530c819733bce10bbc6fd7dc4b983",
+          "security/remove-hardcoded-broker-credentials-2026-11-25": "44ed33607df2de9f05bdfc0da489b98c3f2f3ca2"
         },
         "branch_tip_fix_commit": "e80957c3ae7dd03e6fe4db4326ff3bd1c7384110",
         "existing_security_prs": [
@@ -573,6 +606,17 @@
         "independent_verification": "PENDING",
         "deployment_blocked": true,
         "federation_promotion_blocked": true
+      },
+      "history_rewrite_first_changed_commit": "a413199f527e6e7bc55136621c0147b13b56bde6",
+      "history_rewrite_commits_rewritten": 44,
+      "history_rewrite_changed_refs": 12,
+      "history_rewrite_affected_pr_head_refs": 6,
+      "history_rewrite_verification": {
+        "ref_names_preserved": true,
+        "remote_branch_heads_match_rewritten_heads": true,
+        "git_fsck": "PASS",
+        "lfs": "NOT_IN_USE",
+        "verification_scope": "All refs present in full mirror clone, including locally rewritten refs/pull; remote branch refs pushed. GitHub cached old commit/PR views not purged."
       }
     },
     {
@@ -681,6 +725,17 @@
       ],
       "finding": "Turbo private-key path absent from all 13 current heads; AI Trade Terminal source file retained and current branch-tip credential configuration uses environment values with fail-closed auth checks. Historical content, provider-side credential revocation, inaccessible security-PR CI failure cause, and independent review remain unresolved.",
       "evidence": "current_tip_recheck_2026_12_28"
+    },
+    {
+      "date": "2026-12-28",
+      "scope": [
+        "Shtenco/synergy_usds",
+        "Shtenco/synergy_cashero",
+        "Shtenco/synergy_turbo_linux",
+        "Shtenco/synergy_ai_trade_terminal"
+      ],
+      "finding": "Rewrote sensitive history in fresh full mirrors, verified ref-name preservation, target-path or known-literal absence, and git fsck PASS, then pushed all branch heads with exact expected-SHA leases. GitHub PR-head refs for active blocker PRs track rewritten heads; cached old commit/PR views remain pending Support cleanup. External rotation evidence and independent review are still missing, so all gates remain active.",
+      "evidence": "history_rewrite_verification"
     }
   ]
 }
